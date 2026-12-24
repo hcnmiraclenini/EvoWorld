@@ -1,8 +1,8 @@
 {
   "schema": "evoworld-reproducibility-v1",
-  "generated_utc": "2026-12-24T05:14:53.536476+00:00",
+  "generated_utc": "2026-12-24T05:17:08.404914+00:00",
   "repository": "EvoWorld Unified World State",
-  "git_commit": "c905b6dc4a95314e34668c3972e0b286807861b4",
+  "git_commit": "acf47b9f7fed51847aec2407361b86c9ae727eed",
   "source_checkout_scope": true,
   "full_training_reproduction": false,
   "python": "3.9.16 (main, Mar  8 2023, 10:39:24) [MSC v.1916 64 bit (AMD64)]",
@@ -298,7 +298,7 @@
   "commands_run": [
     {
       "command": "D:\\Anaconda\\python.exe -B -m evoworld_lean verify",
-      "started_utc": "2026-12-24T05:14:59.111624+00:00",
+      "started_utc": "2026-12-24T05:17:13.174241+00:00",
       "returncode": 0,
       "status": "pass",
       "stdout_tail": "EvoWorld Lean: 28 files verified\n",
@@ -306,18 +306,34 @@
     },
     {
       "command": "D:\\Anaconda\\python.exe -B -m unittest discover -s tests -v",
-      "started_utc": "2026-12-24T05:15:04.668175+00:00",
+      "started_utc": "2026-12-24T05:17:18.218975+00:00",
       "returncode": 0,
       "status": "pass",
       "stdout_tail": "",
-      "stderr_tail": "test_component_identity (test_causal.CausalTests) ... ok\ntest_exact_boundary (test_causal.CausalTests) ... ok\ntest_future_perturbation (test_causal.CausalTests) ... ok\ntest_vectorized_matches_sequential (test_causal.CausalTests) ... ok\ntest_independent_readout (test_geometry.Geometry) ... ok\ntest_orthogonal (test_geometry.Geometry) ... ok\ntest_future_changes_cannot_change_prediction (test_inference.EndToEnd) ... ok\ntest_start_update (test_inference.EndToEnd) ... ok\ntest_feedback_exact_maturity (test_pruning.Pruning) ... ok\ntest_level_and_shape (test_pruning.Pruning) ... ok\ntest_removed (test_pruning.Pruning) ... ok\ntest_api_shape (test_world_model.WorldFacadeTests) ... ok\ntest_state_before_start (test_world_model.WorldFacadeTests) ... ok\ntest_future_perturbation_does_not_change_forecast (test_world_state.WorldStateContract) ... ok\ntest_start_and_updates_match_bitwise (test_world_state.WorldStateContract) ... ok\n\n----------------------------------------------------------------------\nRan 15 tests in 37.452s\n\nOK\n"
+      "stderr_tail": "test_component_identity (test_causal.CausalTests) ... ok\ntest_exact_boundary (test_causal.CausalTests) ... ok\ntest_future_perturbation (test_causal.CausalTests) ... ok\ntest_vectorized_matches_sequential (test_causal.CausalTests) ... ok\ntest_independent_readout (test_geometry.Geometry) ... ok\ntest_orthogonal (test_geometry.Geometry) ... ok\ntest_future_changes_cannot_change_prediction (test_inference.EndToEnd) ... ok\ntest_start_update (test_inference.EndToEnd) ... ok\ntest_feedback_exact_maturity (test_pruning.Pruning) ... ok\ntest_level_and_shape (test_pruning.Pruning) ... ok\ntest_removed (test_pruning.Pruning) ... ok\ntest_api_shape (test_world_model.WorldFacadeTests) ... ok\ntest_state_before_start (test_world_model.WorldFacadeTests) ... ok\ntest_future_perturbation_does_not_change_forecast (test_world_state.WorldStateContract) ... ok\ntest_start_and_updates_match_bitwise (test_world_state.WorldStateContract) ... ok\n\n----------------------------------------------------------------------\nRan 15 tests in 40.485s\n\nOK\n"
     },
     {
       "command": "D:\\Anaconda\\python.exe -B tools/check_records.py",
-      "started_utc": "2026-12-24T05:15:47.167233+00:00",
+      "started_utc": "2026-12-24T05:18:03.462703+00:00",
       "returncode": 0,
       "status": "pass",
       "stdout_tail": "精简版 Lean [0.24661072 0.28381436 0.15980973 0.08680099] [('Envelope', 4, 9), ('CARNet', 8, 9), ('MS-FLOW', 7, 9), ('TStruct', 3, 7)]\n单策略 · 均值优先 [0.24643799 0.28369187 0.15964011 0.08679789] [('Envelope', 4, 9), ('CARNet', 8, 9), ('MS-FLOW', 7, 9), ('TStruct', 3, 7)]\n高精度存档 · 四项不退 [0.24633183 0.28360636 0.15954311 0.08678872] [('Envelope', 4, 9), ('CARNet', 8, 9), ('MS-FLOW', 7, 9), ('TStruct', 3, 7)]\n最低 MSE 存档 [0.24632432 0.28357476 0.1595167  0.08680762] [('Envelope', 4, 9), ('CARNet', 8, 9), ('MS-FLOW', 7, 9), ('TStruct', 3, 7)]\n最低 MAE 记录 [0.24638054 0.2835739  0.15958607 0.08679447] [('Envelope', 4, 9), ('CARNet', 8, 9), ('MS-FLOW', 7, 9), ('TStruct', 3, 7)]\nRecorded archives checked. Guarded single-policy rows: 8\n",
+      "stderr_tail": ""
+    },
+    {
+      "command": "D:\\Anaconda\\python.exe -B tools/compare.py",
+      "started_utc": "2026-12-24T05:18:04.251295+00:00",
+      "returncode": 0,
+      "status": "pass",
+      "stdout_tail": "method group n mse mae both both_margin\nEnvelope task 9 5 5 4 4\nEnvelope horizon 30 15 15 13 12\nTStruct task 7 4 4 3 3\nTStruct horizon 28 14 17 12 12\nDUET task 7 5 7 5 5\nDUET horizon 28 22 28 22 21\nPhaseFormer task 7 7 5 5 5\nPhaseFormer horizon 28 25 23 22 20\nCycleNet task 7 7 7 7 7\nCycleNet horizon 28 26 28 26 26\nGTR task 7 7 7 7 7\nGTR horizon 28 28 28 28 28\nTimeEmb task 7 7 7 7 7\nTimeEmb horizon 28 28 28 28 28\nTQNet task 9 9 9 9 9\nTQNet horizon 30 30 30 30 30\nPatchTST task 9 9 9 9 9\nPatchTST horizon 30 30 30 30 30\nDLinear task 7 7 7 7 7\nDLinear horizon 28 28 28 28 28\nMS-FLOW task 9 8 7 7 7\nMS-FLOW horizon 30 27 23 23 22\nCARNet task 9 8 9 8 8\nCARNet horizon 30 29 30 29 29\nPAMNet task 2 2 2 2 1\nPAMNet horizon 2 2 2 2 1\nVLBM task 2 2 2 2 2\nVLBM horizon 2 2 2 2 2\nCvLoss task 2 2 2 2 2\nCvLoss horizon 2 2 2 2 2\niTransformer task 2 2 2 2 2\niTransformer horizon 2 2 2 2 2\nPRELUDE task 1 1 1 1 1\nLinear96 task 9 9 9 9 9\nLinear96 horizon 30 30 30 30 30\nLinear720 task 9 9 9 9 9\nLinear720 horizon 30 30 30 30 30\nNLinear96 task 9 9 9 9 9\nNLinear96 horizon 30 30 30 30 30\nNLinear720 task 9 9 9 9 9\nNLinear720 horizon 30 27 30 27 27\n",
+      "stderr_tail": ""
+    },
+    {
+      "command": "D:\\Anaconda\\python.exe -B tools/icml_figures.py",
+      "started_utc": "2026-12-24T05:18:05.886058+00:00",
+      "returncode": 0,
+      "status": "pass",
+      "stdout_tail": "C:\\Users\\huangchanni\\Documents\\Codex\\2026-12-22\\evoworld-full-iir-memory\\outputs\\EvoWorld-WorldModel\\reports\\figures\\icml_architecture.svg\nC:\\Users\\huangchanni\\Documents\\Codex\\2026-12-22\\evoworld-full-iir-memory\\outputs\\EvoWorld-WorldModel\\reports\\figures\\training_inference.svg\nC:\\Users\\huangchanni\\Documents\\Codex\\2026-12-22\\evoworld-full-iir-memory\\outputs\\EvoWorld-WorldModel\\reports\\figures\\overall_performance.svg\nC:\\Users\\huangchanni\\Documents\\Codex\\2026-12-22\\evoworld-full-iir-memory\\outputs\\EvoWorld-WorldModel\\reports\\figures\\per_task_performance.svg\n",
       "stderr_tail": ""
     }
   ]

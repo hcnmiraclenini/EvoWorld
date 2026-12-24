@@ -115,7 +115,9 @@ def main():
         run([sys.executable, "-B", "-m", "evoworld_lean", "verify"]),
         run([sys.executable, "-B", "-m", "unittest", "discover", "-s", "tests", "-v"], 600),
         run([sys.executable, "-B", "tools/check_records.py"], 600,
-            {**dict(__import__("os").environ), "PYTHONIOENCODING": "utf-8"})]
+            {**dict(__import__("os").environ), "PYTHONIOENCODING": "utf-8"}),
+        run([sys.executable, "-B", "tools/compare.py"], 600),
+        run([sys.executable, "-B", "tools/icml_figures.py"], 300)]
     path = OUT / "reproducibility_manifest.json"
     path.write_text(json.dumps(manifest, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     print(path)
