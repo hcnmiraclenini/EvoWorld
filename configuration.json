@@ -1,0 +1,12 @@
+{
+  "stage": "joint",
+  "name": "single_withoutSafe_noNear+rank16+two",
+  "policy": "single",
+  "steps": 2,
+  "removed": [
+    "Safe",
+    "AnnualSafe"
+  ],
+  "rank": 16,
+  "bytes": 524198642
+}

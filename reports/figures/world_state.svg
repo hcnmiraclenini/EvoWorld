@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="620" viewBox="0 0 1200 620">
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1"><stop offset="0" stop-color="#f7fbff"/><stop offset="1" stop-color="#eef4ff"/></linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="4" stdDeviation="5" flood-color="#19324d" flood-opacity=".14"/></filter>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#335c81"/></marker>
+    <style>
+      .title { font: 700 28px Arial, sans-serif; fill: #19324d }
+      .label { font: 700 18px Arial, sans-serif; fill: #19324d }
+      .text { font: 15px Arial, sans-serif; fill: #35516b }
+      .small { font: 13px Arial, sans-serif; fill: #536f88 }
+      .box { stroke: #8db1d3; stroke-width: 2; rx: 16; filter: url(#shadow) }
+      .arrow { stroke: #335c81; stroke-width: 3; fill: none; marker-end: url(#arrow) }
+    </style>
+  </defs>
+  <rect width="1200" height="620" fill="url(#bg)"/>
+  <text x="60" y="55" class="title">EvoWorld Unified World State</text>
+  <text x="60" y="82" class="small">One causal transition unifies short-term dynamics, long-history memory and delayed trust.</text>
+  <rect x="60" y="135" width="205" height="88" fill="#ffffff" class="box"/>
+  <text x="83" y="170" class="label">真实观测 x<tspan baseline-shift="sub">t</tspan></text>
+  <text x="83" y="198" class="text">one newly arrived row</text>
+  <rect x="330" y="105" width="520" height="270" fill="#e6f2ff" class="box"/>
+  <text x="365" y="142" class="label">世界状态 W<tspan baseline-shift="sub">t</tspan></text>
+  <text x="365" y="171" class="text">X<tspan baseline-shift="sub">t</tspan>  recent 96 real observations</text>
+  <text x="365" y="198" class="text">Z<tspan baseline-shift="sub">t</tspan>  t−97 and older real history</text>
+  <text x="365" y="225" class="text">J<tspan baseline-shift="sub">t</tspan>  generated trajectory candidates</text>
+  <text x="365" y="252" class="text">E<tspan baseline-shift="sub">t</tspan>  matured level and shape errors</text>
+  <text x="365" y="279" class="text">Π<tspan baseline-shift="sub">t</tspan>  source trust and selection</text>
+  <text x="365" y="326" class="small">W<tspan baseline-shift="sub">t+1</tspan> = T<tspan baseline-shift="sub">Θ</tspan>(W<tspan baseline-shift="sub">t</tspan>, x<tspan baseline-shift="sub">t</tspan>)</text>
+  <rect x="920" y="120" width="220" height="105" fill="#fff7e6" class="box"/>
+  <text x="945" y="157" class="label">候选生成</text><text x="945" y="184" class="text">state rollout</text><text x="945" y="207" class="text">long-memory references</text>
+  <rect x="920" y="275" width="220" height="105" fill="#fff7e6" class="box"/>
+  <text x="945" y="312" class="label">成熟反馈</text><text x="945" y="339" class="text">wait for true block</text><text x="945" y="362" class="text">update Π<tspan baseline-shift="sub">t</tspan></text>
+  <rect x="330" y="445" width="520" height="105" fill="#e8f8f0" class="box"/>
+  <text x="365" y="482" class="label">正交水平 / 波形读出</text><text x="365" y="511" class="text">P = 11ᵀ / 12,  Q = I − P</text><text x="365" y="535" class="small">ŷ = B + Σᵢ [wᵢᴸ P(Rᵢ−B) + wᵢᵂ Q(Rᵢ−B)]</text>
+  <rect x="920" y="445" width="220" height="105" fill="#ffffff" class="box"/>
+  <text x="945" y="482" class="label">最终预测 ŷ</text><text x="945" y="511" class="text">original-unit forecast</text><text x="945" y="535" class="text">no predicted value in memory</text>
+  <path d="M265 179 L330 179" class="arrow"/><path d="M850 195 L920 173" class="arrow"/><path d="M1030 225 L1030 275" class="arrow"/><path d="M920 328 L850 328" class="arrow"/><path d="M590 375 L590 445" class="arrow"/><path d="M850 497 L920 497" class="arrow"/>
+  <text x="73" y="590" class="small">The facade preserves the frozen Lean numerical path and exposes one inspectable state transition.</text>
+</svg>

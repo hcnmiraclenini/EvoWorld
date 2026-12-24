@@ -1,0 +1,34 @@
+/root/data3/huangchanni/moe/ts_restart/时序系统调研/EvoWorld/EvoWorld-Lean-Study/single/pruned/evoworld_lean/engine/base/runtime.py
+/root/data3/huangchanni/moe/ts_restart/时序系统调研/EvoWorld/EvoWorld-Lean-Study/single/pruned/evoworld_lean/engine/experts.py
+/root/data3/huangchanni/moe/ts_restart/时序系统调研/EvoWorld/EvoWorld-Lean-Study/single/pruned/evoworld_lean/engine/fusion.py
+{
+  "stage": "finalists",
+  "name": "single_withoutTrust_noNear+rank16+two+noLimit",
+  "policy": "single",
+  "steps": 2,
+  "removed": [
+    "Trust"
+  ],
+  "rank": 16,
+  "bytes": 524198642
+}
+ready single
+PEMS03 14 0.03030303030303031 31.83088167011738
+ETTh1 121 0.37254901960784315 35.75767098367214
+PEMS08 50 0.17948717948717952 41.05257808417082
+ETTm1 14 0.030303030303030307 9.436347492039204
+ETTm2 14 0.030303030303030307 9.308346465229988
+Weather 14 0.03030303030303031 10.083965077996254
+Electricity 14 0.03030303030303031 61.72341160476208
+ETTh2 121 0.37254901960784315 19.33127249777317
+Traffic 14 0.030303030303030314 146.40849231928587
+       task                                           arm  origins  max_abs_metric_gap  max_ref_mass    seconds
+      ETTh1 single_withoutTrust_noNear+rank16+two+noLimit      121        2.926305e-08      0.372549  35.757671
+      ETTh2 single_withoutTrust_noNear+rank16+two+noLimit      121        1.648655e-08      0.372549  19.331272
+      ETTm1 single_withoutTrust_noNear+rank16+two+noLimit       14        2.947459e-08      0.030303   9.436347
+      ETTm2 single_withoutTrust_noNear+rank16+two+noLimit       14        6.719520e-09      0.030303   9.308346
+    Weather single_withoutTrust_noNear+rank16+two+noLimit       14        8.213803e-09      0.030303  10.083965
+Electricity single_withoutTrust_noNear+rank16+two+noLimit       14        2.070053e-08      0.030303  61.723412
+    Traffic single_withoutTrust_noNear+rank16+two+noLimit       14        1.747829e-08      0.030303 146.408492
+     PEMS03 single_withoutTrust_noNear+rank16+two+noLimit       14        1.341886e-09      0.030303  31.830882
+     PEMS08 single_withoutTrust_noNear+rank16+two+noLimit       50        1.028160e-04      0.179487  41.052578

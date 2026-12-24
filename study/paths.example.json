@@ -1,0 +1,11 @@
+{
+  "ETTh1": "data/ETTh1.csv",
+  "ETTh2": "data/ETTh2.csv",
+  "ETTm1": "data/ETTm1.csv",
+  "ETTm2": "data/ETTm2.csv",
+  "Weather": "data/weather.csv",
+  "Electricity": "data/electricity.csv",
+  "Traffic": "data/traffic.csv",
+  "PEMS03": "data/PEMS03.npz",
+  "PEMS08": "data/PEMS08.npz"
+}

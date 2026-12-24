@@ -1,0 +1,4 @@
+# Preserve archived evidence, CSV files and digests exactly on every platform.
+* -text
+
+*.pt filter=lfs diff=lfs merge=lfs -text

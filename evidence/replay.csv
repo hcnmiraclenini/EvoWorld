@@ -1,0 +1,10 @@
+task,origins,hash_match,max_metric_gap
+Traffic,14,14,0.0
+Electricity,14,14,0.0
+ETTh1,121,121,0.0
+PEMS08,50,50,0.0
+PEMS03,14,14,0.0
+ETTh2,121,121,0.0
+ETTm1,14,14,0.0
+ETTm2,14,14,0.0
+Weather,14,14,0.0

@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>EvoWorld 统一世界状态模型</title>
+<style>
+body{margin:0;background:#f4f7fb;color:#20364d;font-family:Segoe UI,Arial,sans-serif;line-height:1.7}
+main{max-width:980px;margin:36px auto;padding:0 28px 56px;background:#fff;box-shadow:0 12px 40px #17324d18}
+h1{font-size:34px;margin:28px 0 4px;color:#153b5b}h2{margin-top:34px;color:#1e5c85;border-bottom:2px solid #dbe9f5;padding-bottom:6px}
+.lead{font-size:18px;color:#45657e}.cards{display:flex;gap:14px;flex-wrap:wrap}.card{background:#eef7ff;border:1px solid #bfd8ec;border-radius:12px;padding:12px 18px;min-width:140px}.card b{display:block;font-size:23px;color:#0f5c8c}
+table{border-collapse:collapse;width:100%;margin:12px 0 20px}th,td{border:1px solid #d3e0eb;padding:8px;text-align:right}th:first-child,td:first-child{text-align:left}th{background:#eaf4fb}
+.eq{background:#f5faf7;border-left:5px solid #48a878;padding:14px 18px;margin:14px 0;font-family:Georgia,serif;font-size:18px}
+.note{background:#fff8e9;border-left:5px solid #e7a52c;padding:12px 16px}.figure{width:100%;margin:12px 0 20px}
+code{background:#eef2f5;padding:2px 5px;border-radius:4px}pre{background:#102638;color:#e6f2fb;padding:14px;border-radius:8px;overflow:auto}
+li{margin:5px 0}.footer{color:#6b8296;font-size:13px;margin-top:34px}
+</style></head>
+<body><main>
+<h1>EvoWorld 统一世界状态模型</h1>
+<p class="lead">把短期状态推演、长期真实历史记忆、到期误差反馈以及水平与波形可信度读出放进一个因果世界状态接口，同时保持 Lean 已验证的数值路径。</p>
+<div class="cards"><div class="card">MSE<b>0.246611</b></div><div class="card">MAE<b>0.283814</b></div><div class="card">12 步水平<b>0.159810</b></div><div class="card">12 步波形<b>0.086801</b></div></div>
+<h2>模型结构</h2>
+<img class="figure" src="figures/world_state.svg" alt="EvoWorld unified world state diagram">
+<p>在预测起点 <code>t</code>，统一状态写成 <code>W_t=(X_t,Z_t,J_t,E_t,Pi_t,Theta)</code>。<code>X_t</code> 是最近 96 步真实观测，<code>Z_t</code> 是 <code>t-97</code> 以前的真实历史和由它得到的长期参照，<code>J_t</code> 是候选轨迹，<code>E_t</code> 是已经成熟的误差统计，<code>Pi_t</code> 是可信度与选择系数。</p>
+<div class="eq">W<sub>t+1</sub> = T<sub>Θ</sub>(W<sub>t</sub>, x<sub>t</sub>)，&nbsp; C<sub>t</sub> = G<sub>Θ</sub>(W<sub>t</sub>)，&nbsp; ŷ<sub>t:t+H</sub> = R<sub>Θ</sub>(C<sub>t</sub>, E<sub>t</sub>)</div>
+<p>每次更新先消费真实新行，再推进状态与长期记忆，再登记已经到期的误差，最后生成下一条预测。预测值不会写入真实历史。</p>
+<h2>水平与波形读出</h2>
+<p>对每个 12 步块，令 <code>P=11ᵀ/12</code>，<code>Q=I-P</code>。<code>P</code> 保留块平均水平，<code>Q</code> 保留去均值起伏。若 <code>B</code> 是主体基线、<code>R_i</code> 是长期参照，最终读出为</p>
+<div class="eq">ŷ = B + Σ<sub>i</sub>[ w<sub>i</sub><sup>L</sup>P(R<sub>i</sub>−B) + w<sub>i</sub><sup>W</sup>Q(R<sub>i</sub>−B) ]</div>
+<p>因为两个投影正交，误差可分为水平误差与波形误差。长期记忆可以提供历史形状，可信度可以分别决定它是否适合修正整体高度和块内起伏。</p>
+<h2>结果与边界</h2>
+<table><tr><th>九任务等权平均</th><th>MSE</th><th>MAE</th><th>12 步水平</th><th>12 步波形</th></tr><tr><td><b>EvoWorld Unified World State</b></td><td><b>0.246611</b></td><td><b>0.283814</b></td><td>0.159810</td><td>0.086801</td></tr></table>
+<p>这些数值与 Lean 冻结结果一致。合约测试检查了逐步输出哈希、未来数据扰动、最近窗口长度和长期历史截止点。测试结果为 15/15 通过，权重核验为 28/28。</p>
+<div class="note"><b>准确表述：</b>这是一个保持数值等价的世界模型式重构，不是重新训练出的单一神经网络。上一轮真正把机制压成单一端到端网络的实验最好为 MSE 0.272407、MAE 0.301272，因此当前版本保留已验证的内部机制，用一个状态转移接口统一表达。</div>
+<h2>公开比较的写法</h2>
+<p>论文主文适合比较 Lean 与 WorldState facade 的逐任务等价性，再比较同协议内部消融，最后报告公开论文的参考数字。已有存档中，Lean 相对 CARNet 任务级双指标胜出 8/9，相对 MS-FLOW 为 7/9，相对 TStruct 的可比任务为 3/7。由于论文之间的输入长度、切分和起点不同，这些数字应标注为跨论文参考，不能写成统一协议下超过全部最新 SOTA。</p>
+<h2>复现</h2>
+<pre>python -B -m evoworld_lean verify
+python -B -m unittest discover -s tests -v
+python -B tools/compare.py
+python -B tools/check_records.py</pre>
+<p class="footer">正式模型目录未修改。独立仓库中的 world_model.py 与 evoworld_lean.world_state 使用同一个 EvoWorldWorldModel 实现。</p>
+</main></body></html>

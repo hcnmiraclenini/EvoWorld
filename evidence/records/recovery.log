@@ -1,0 +1,66 @@
+/root/data3/huangchanni/moe/ts_restart/时序系统调研/EvoWorld/EvoWorld-Lean-Study/constrained/pruned/evoworld_lean/engine/base/runtime.py
+/root/data3/huangchanni/moe/ts_restart/时序系统调研/EvoWorld/EvoWorld-Lean-Study/constrained/pruned/evoworld_lean/engine/experts.py
+/root/data3/huangchanni/moe/ts_restart/时序系统调研/EvoWorld/EvoWorld-Lean-Study/constrained/pruned/evoworld_lean/engine/fusion.py
+{
+  "stage": "combo",
+  "name": "both_noNear+rank16+two+noLimit",
+  "policy": "both",
+  "steps": 2,
+  "removed": [],
+  "rank": 16,
+  "bytes": 524198642
+}
+ready constrained
+/root/data3/huangchanni/moe/ts_restart/时序系统调研/EvoWorld/EvoWorld-Lean-Study/mse/pruned/evoworld_lean/engine/base/runtime.py
+/root/data3/huangchanni/moe/ts_restart/时序系统调研/EvoWorld/EvoWorld-Lean-Study/mse/pruned/evoworld_lean/engine/experts.py
+/root/data3/huangchanni/moe/ts_restart/时序系统调研/EvoWorld/EvoWorld-Lean-Study/mse/pruned/evoworld_lean/engine/fusion.py
+{
+  "stage": "finalists",
+  "name": "both_withoutAbsolute_noNear+rank16+two+noLimit",
+  "policy": "both",
+  "steps": 2,
+  "removed": [
+    "Absolute"
+  ],
+  "rank": 16,
+  "bytes": 524198642
+}
+ready mse
+PEMS03 14 0.03030303030303031 33.534414306283
+PEMS03 14 0.03030303030303031 34.054428555071354
+ETTh1 121 0.37254901960784315 38.28228668868542
+ETTh1 121 0.37254901960784315 38.44916793704033
+PEMS08 50 0.17948717948717952 43.00916116684675
+PEMS08 50 0.17948717948717952 43.64708490669727
+ETTm1 14 0.030303030303030307 9.690907791256905
+ETTm1 14 0.030303030303030307 9.599860191345215
+ETTm2 14 0.030303030303030307 9.372156217694283
+ETTm2 14 0.030303030303030307 9.50022006034851
+Weather 14 0.03030303030303031 10.423957489430904
+Weather 14 0.03030303030303031 10.237640768289566
+Electricity 14 0.03030303030303031 65.1892898529768
+Electricity 14 0.03030303030303031 65.21336567401886
+ETTh2 121 0.37254901960784315 20.23665151745081
+ETTh2 121 0.37254901960784315 20.569916658103466
+Traffic 14 0.030303030303030314 157.6867526844144
+Traffic 14 0.030303030303030314 159.4147145152092
+       task                                            arm  origins  max_abs_metric_gap  max_ref_mass    seconds
+      ETTh1 both_withoutAbsolute_noNear+rank16+two+noLimit      121        2.905477e-08      0.372549  38.282287
+      ETTh2 both_withoutAbsolute_noNear+rank16+two+noLimit      121        1.648655e-08      0.372549  20.236652
+      ETTm1 both_withoutAbsolute_noNear+rank16+two+noLimit       14        2.947459e-08      0.030303   9.690908
+      ETTm2 both_withoutAbsolute_noNear+rank16+two+noLimit       14        6.719520e-09      0.030303   9.372156
+    Weather both_withoutAbsolute_noNear+rank16+two+noLimit       14        8.213803e-09      0.030303  10.423957
+Electricity both_withoutAbsolute_noNear+rank16+two+noLimit       14        2.070053e-08      0.030303  65.189290
+    Traffic both_withoutAbsolute_noNear+rank16+two+noLimit       14        1.747829e-08      0.030303 157.686753
+     PEMS03 both_withoutAbsolute_noNear+rank16+two+noLimit       14        1.341886e-09      0.030303  33.534414
+     PEMS08 both_withoutAbsolute_noNear+rank16+two+noLimit       50        1.028160e-04      0.179487  43.009161
+       task                            arm  origins  max_abs_metric_gap  max_ref_mass    seconds
+      ETTh1 both_noNear+rank16+two+noLimit      121        2.905477e-08      0.372549  38.449168
+      ETTh2 both_noNear+rank16+two+noLimit      121        1.648655e-08      0.372549  20.569917
+      ETTm1 both_noNear+rank16+two+noLimit       14        2.947459e-08      0.030303   9.599860
+      ETTm2 both_noNear+rank16+two+noLimit       14        6.719520e-09      0.030303   9.500220
+    Weather both_noNear+rank16+two+noLimit       14        8.213803e-09      0.030303  10.237641
+Electricity both_noNear+rank16+two+noLimit       14        2.070053e-08      0.030303  65.213366
+    Traffic both_noNear+rank16+two+noLimit       14        1.747829e-08      0.030303 159.414715
+     PEMS03 both_noNear+rank16+two+noLimit       14        1.341886e-09      0.030303  34.054429
+     PEMS08 both_noNear+rank16+two+noLimit       50        1.028160e-04      0.179487  43.647085
