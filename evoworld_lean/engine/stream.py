@@ -9,8 +9,9 @@ from .selector import Selector, providers
 from .calibration import annual, context
 from .feedback import combine
 from .corrections import metrics
+from ..paths import resolve_weights
 
-WEIGHTS = Path(__file__).resolve().parents[2] / "weights"
+WEIGHTS = resolve_weights()
 
 
 class Window:

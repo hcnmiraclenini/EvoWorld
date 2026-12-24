@@ -85,7 +85,10 @@ def main():
         "commands": ["python -m pip install -e .", "python -B -m evoworld_lean verify",
             "python -B -m unittest discover -s tests -v", "python -B tools/check_records.py",
             "python -B tools/figures.py", "python -B tools/report.py",
-            "python -B -m evoworld_lean evaluate --task ETTh1 --input data/ETTh1.csv --output etth1_eval.csv --limit 3"],
+            "python -B -m evoworld_lean evaluate --task ETTh1 --input data/ETTh1.csv --output etth1_eval.csv --limit 3",
+            "python -B tools/bootstrap_ci.py",
+            "python -B tools/cross_seed_ci.py",
+            "python -B tools/run_blind_holdout.py --help"],
         "known_limits": [
             "Raw nine-dataset files are not shipped. Full evaluate/replay needs paths.json and original CSV/NPZ files.",
             "The final Lean training and model-selection pipeline is not shipped as a complete executable chain.",
@@ -117,7 +120,12 @@ def main():
         run([sys.executable, "-B", "tools/check_records.py"], 600,
             {**dict(__import__("os").environ), "PYTHONIOENCODING": "utf-8"}),
         run([sys.executable, "-B", "tools/compare.py"], 600),
-        run([sys.executable, "-B", "tools/icml_figures.py"], 300)]
+        run([sys.executable, "-B", "tools/icml_figures.py"], 300),
+        run([sys.executable, "-B", "tools/bootstrap_ci.py"], 600,
+            {**dict(__import__("os").environ), "OMP_NUM_THREADS": "1",
+             "OPENBLAS_NUM_THREADS": "1", "MKL_NUM_THREADS": "1"}),
+        run([sys.executable, "-B", "tools/cross_seed_ci.py"], 300),
+        run([sys.executable, "-B", "tools/run_blind_holdout.py", "--help"], 300)]
     path = OUT / "reproducibility_manifest.json"
     path.write_text(json.dumps(manifest, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     print(path)

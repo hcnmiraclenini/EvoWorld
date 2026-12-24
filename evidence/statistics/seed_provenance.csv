@@ -1,0 +1,3 @@
+scope,status,reason
+final_lean_cross_seed,NOT_AVAILABLE,Final .pt/.fit/.K artifacts do not identify separate seed outputs
+joint_protocol_seeds,PROTOCOL_ONLY,"Seeds 0,1,2 and formulas are recorded in evidence/joint_protocol.md; no per-seed metrics are archived"

@@ -1,11 +1,14 @@
-"""Runtime configuration for the frozen source-checkout model."""
+"""Runtime configuration for the frozen model."""
 
 import json
-from pathlib import Path
+from .paths import resolve_config
 
-ROOT = Path(__file__).resolve().parents[1]
-CONFIG_PATH = ROOT / "configuration.json"
-CONFIG = json.loads(CONFIG_PATH.read_text(encoding="utf-8"))
+CONFIG_PATH = resolve_config()
+CONFIG = (json.loads(CONFIG_PATH.read_text(encoding="utf-8"))
+          if CONFIG_PATH is not None else {
+              "runtime_policy": "Dual",
+              "variant_name": "unknown",
+          })
 RUNTIME_POLICY = CONFIG.get("runtime_policy", "Dual")
 VARIANT_NAME = CONFIG.get("variant_name", CONFIG.get("name", "unknown"))
 

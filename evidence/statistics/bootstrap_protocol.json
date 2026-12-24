@@ -1,0 +1,23 @@
+{
+  "archive": "evidence/origins/*.npz",
+  "archive_semantics": "per-origin rows [MSE, MAE, level12, wave12]",
+  "estimand": "average horizons within each task, then equal average over nine tasks",
+  "bootstrap": "moving contiguous blocks sampled with replacement",
+  "block_length": "min(max(48, horizon), number_of_origins)",
+  "interval": "percentile 2.5th and 97.5th quantiles of bootstrap draws",
+  "paired_comparison": "same sampled blocks for Lean and baseline; positive baseline-minus-Lean means Lean lower error",
+  "repetitions": 2000,
+  "seed": 20261224,
+  "blas_threads": 1,
+  "methods": [
+    "Lean",
+    "NLinear720",
+    "Linear96"
+  ],
+  "cross_seed_status": "unavailable from current artifact archive",
+  "limitations": [
+    "This is descriptive uncertainty on archived predictions, not a retraining experiment.",
+    "Origin blocks account for overlap but do not model between-seed variation.",
+    "The raw nine datasets and blind future-period predictions are not shipped in this independent repository."
+  ]
+}

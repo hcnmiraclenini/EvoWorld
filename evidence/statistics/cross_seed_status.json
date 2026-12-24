@@ -1,0 +1,13 @@
+{
+  "status": "NOT_AVAILABLE",
+  "input": "evidence\\statistics\\seed_metrics.csv",
+  "reason": "No per-seed metric table is archived; final Lean artifacts lack seed mapping.",
+  "required_columns": [
+    "task",
+    "seed",
+    "MSE",
+    "MAE",
+    "level12",
+    "wave12"
+  ]
+}

@@ -65,7 +65,15 @@ python -B tools/explore.py
 
 这会核对 28 份权重、时间边界和 191,596 个已封存起点与长度指标，生成报告 HTML、SVG、交互查表与 CSV。它重建的是已有结果表，不会从指标文件恢复原始观测并重新完成九任务全量推理。PDF 和 PNG 已随包提供。打印 PDF 使用 A4、无额外页边距、关闭页眉页脚、开启背景。若安装 Node，可运行 `node tools/test_explore.cjs`。研究包已有归档，脚本重建输出时请用工作副本。
 
-ICML 投稿前审计见 [ICML 2027 投稿前审稿报告](reports/icml2027_pre_submission_review.md) 和 [审计记录](audits/reproducibility_manifest.json)。本地统一图表由 `python -B tools/icml_figures.py` 生成。源代码安装入口由 `pyproject.toml` 提供，推理仍需要仓库根目录的 `weights/`。
+ICML 投稿前审计见 [ICML 2027 投稿前审稿报告](reports/icml2027_pre_submission_review.md) 和 [审计记录](audits/reproducibility_manifest.json)。本地统一图表由 `python -B tools/icml_figures.py` 生成。P0 封存、盲测协议和统计状态见 [P0 状态](study/P0_status.md) 与 [材料护照](study/P0_material_passport.md)。源代码安装入口由 `pyproject.toml` 提供，推理权重可放在仓库根目录 `weights/`，也可用 `EVOWORLD_WEIGHTS` 或 `EvoWorldLean(..., weights=...)` 显式指定。
+
+P0 统计命令如下。起点聚类区间已经实际生成，跨 seed 工具在缺少最终 seed 表时会安全地记录 `NOT_AVAILABLE`，盲测工具只接受 `end_test` 之后的新原始观测。
+
+```sh
+python -B tools/bootstrap_ci.py
+python -B tools/cross_seed_ci.py
+python -B tools/run_blind_holdout.py --help
+```
 
 ## 用原始数据复评
 

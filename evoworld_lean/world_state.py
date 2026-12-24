@@ -61,11 +61,7 @@ class EvoWorldWorldModel:
         if task not in TASKS:
             raise ValueError(f"Unknown task {task!r}. Choose from {TASKS}")
         self._weights = weights
-        # The shipped Lean facade resolves its frozen weight directory itself.
-        # ``weights`` is retained for provenance and API compatibility.  The
-        # frozen Lean implementation resolves its checked-in weights itself,
-        # so this facade does not inject a second parameter source.
-        self._lean = EvoWorldLean(task)
+        self._lean = EvoWorldLean(task, weights=weights)
         self.state: Optional[WorldState] = None
 
     @property
@@ -156,7 +152,7 @@ class EvoWorldWorldModel:
     def reset(self):
         """Drop the facade state.  The next call must be ``start``."""
         self.state = None
-        self._lean = EvoWorldLean(self.task)
+        self._lean = EvoWorldLean(self.task, weights=self._weights)
 
     def snapshot(self):
         """Return the last state view, or ``None`` before cold start."""

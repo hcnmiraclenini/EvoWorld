@@ -21,11 +21,12 @@ class EvoWorldLean:
     sources = SOURCES
     components = COMPONENTS
 
-    def __init__(self, task):
+    def __init__(self, task, weights=WEIGHTS):
         if task not in TASKS:
             raise ValueError(f"Unknown task {task!r}. Choose from {TASKS}")
         self.task = task
-        self._engine = EvoWorldDual(task, policy=RUNTIME_POLICY)
+        self.weights_dir = Path(weights).resolve()
+        self._engine = EvoWorldDual(task, weights=self.weights_dir, policy=RUNTIME_POLICY)
         self.horizons = self._engine.horizons
         self.spans = tuple(zip((0,) + self.horizons, self.horizons))
         self.channels = self._engine.c
@@ -33,16 +34,16 @@ class EvoWorldLean:
         self.day = PER[task]
         self._a = DATASETS[task]["end_train"]
         self._started = False
-        with np.load(WEIGHTS / f"{task}.fit.npz", allow_pickle=False) as data:
+        with np.load(self.weights_dir / f"{task}.fit.npz", allow_pickle=False) as data:
             self._G = data["shared"]
             self._P = data["personal"]
             self._sha = str(data["train_sha"])
-        file = WEIGHTS / f"{task}.K.npz"
+        file = self.weights_dir / f"{task}.K.npz"
         if file.is_file():
             with np.load(file, allow_pickle=False) as z:
                 self._K = list(zip(z["L"], z["R"]))
         else:
-            self._K = np.load(WEIGHTS / f"{task}.K.npy", mmap_mode="r", allow_pickle=False)
+            self._K = np.load(self.weights_dir / f"{task}.K.npy", mmap_mode="r", allow_pickle=False)
 
     def _scale(self, x):
         p = self._engine.experts.p
