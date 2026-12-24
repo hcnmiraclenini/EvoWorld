@@ -29,7 +29,7 @@ origin-cluster intervals, not independent seed intervals.
 python -B tools/bootstrap_ci.py
 ```
 
-The final Lean artifacts do not encode a task-to-seed mapping. Consequently
+The final EvoWorld artifacts do not encode a task-to-seed mapping. Consequently
 `reports/seed_summary.csv` records `final_lean_cross_seed=NOT_AVAILABLE` and
 does not fabricate a standard deviation.
 

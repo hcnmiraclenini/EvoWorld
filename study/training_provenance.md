@@ -1,8 +1,8 @@
-# Final Lean training provenance
+# Final EvoWorld training provenance
 
 The independent repository preserves the final inference artifacts and the
 historical joint-training protocol. It does not contain a complete executable
-chain that starts from raw nine-task files and recreates the final Lean
+chain that starts from raw nine-task files and recreates the final EvoWorld
 weights. The following items are therefore explicitly separated.
 
 | Item | Status | Evidence |
@@ -11,7 +11,7 @@ weights. The following items are therefore explicitly separated.
 | Training/validation/test boundaries | sealed | `evoworld_lean/datasets.json`, data fingerprints |
 | Historical joint-training protocol | protocol only | `evidence/joint_protocol.md` |
 | Final weight to seed mapping | missing | `evidence/statistics/cross_seed_status.json` |
-| Complete raw-data training script | missing | no final Lean trainer is shipped |
+| Complete raw-data training script | missing | no final EvoWorld trainer is shipped |
 | Optimizer, checkpoint and early-stop logs | missing | not present in the independent archive |
 
 The protocol records the earlier seed formulas and causal split rules. Those

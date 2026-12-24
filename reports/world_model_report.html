@@ -2,7 +2,7 @@
 <html lang="zh-CN">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>EvoWorld 统一世界状态模型</title>
+<title>EvoWorld 状态推演时序预测模型</title>
 <style>
 body{margin:0;background:#f4f7fb;color:#20364d;font-family:Segoe UI,Arial,sans-serif;line-height:1.7}
 main{max-width:980px;margin:36px auto;padding:0 28px 56px;background:#fff;box-shadow:0 12px 40px #17324d18}
@@ -15,8 +15,8 @@ code{background:#eef2f5;padding:2px 5px;border-radius:4px}pre{background:#102638
 li{margin:5px 0}.footer{color:#6b8296;font-size:13px;margin-top:34px}
 </style></head>
 <body><main>
-<h1>EvoWorld 统一世界状态模型</h1>
-<p class="lead">把短期状态推演、长期真实历史记忆、到期误差反馈以及水平与波形可信度读出放进一个因果世界状态接口，同时保持 Lean 已验证的数值路径。</p>
+<h1>EvoWorld 状态推演时序预测模型</h1>
+<p class="lead">把短期状态推演、长期真实历史记忆、到期误差反馈以及水平与波形可信度读出放进一个因果世界状态接口，同时保持已验证的冻结数值路径。</p>
 <div class="cards"><div class="card">MSE<b>0.246611</b></div><div class="card">MAE<b>0.283814</b></div><div class="card">12 步水平<b>0.159810</b></div><div class="card">12 步波形<b>0.086801</b></div></div>
 <h2>模型结构</h2>
 <img class="figure" src="figures/world_state.svg" alt="EvoWorld unified world state diagram">
@@ -28,11 +28,11 @@ li{margin:5px 0}.footer{color:#6b8296;font-size:13px;margin-top:34px}
 <div class="eq">ŷ = B + Σ<sub>i</sub>[ w<sub>i</sub><sup>L</sup>P(R<sub>i</sub>−B) + w<sub>i</sub><sup>W</sup>Q(R<sub>i</sub>−B) ]</div>
 <p>因为两个投影正交，误差可分为水平误差与波形误差。长期记忆可以提供历史形状，可信度可以分别决定它是否适合修正整体高度和块内起伏。</p>
 <h2>结果与边界</h2>
-<table><tr><th>九任务等权平均</th><th>MSE</th><th>MAE</th><th>12 步水平</th><th>12 步波形</th></tr><tr><td><b>EvoWorld Unified World State</b></td><td><b>0.246611</b></td><td><b>0.283814</b></td><td>0.159810</td><td>0.086801</td></tr></table>
-<p>这些数值与 Lean 冻结结果一致。合约测试检查了逐步输出哈希、未来数据扰动、最近窗口长度和长期历史截止点。测试结果为 15/15 通过，权重核验为 28/28。</p>
+<table><tr><th>九任务等权平均</th><th>MSE</th><th>MAE</th><th>12 步水平</th><th>12 步波形</th></tr><tr><td><b>EvoWorld</b></td><td><b>0.246611</b></td><td><b>0.283814</b></td><td>0.159810</td><td>0.086801</td></tr></table>
+<p>这些数值与 EvoWorld 冻结结果一致。合约测试检查了逐步输出哈希、未来数据扰动、最近窗口长度和长期历史截止点。测试结果为 15/15 通过，权重核验为 28/28。</p>
 <div class="note"><b>准确表述：</b>这是一个保持数值等价的世界模型式重构，不是重新训练出的单一神经网络。上一轮真正把机制压成单一端到端网络的实验最好为 MSE 0.272407、MAE 0.301272，因此当前版本保留已验证的内部机制，用一个状态转移接口统一表达。</div>
 <h2>公开比较的写法</h2>
-<p>论文主文适合比较 Lean 与 WorldState facade 的逐任务等价性，再比较同协议内部消融，最后报告公开论文的参考数字。已有存档中，Lean 相对 CARNet 任务级双指标胜出 8/9，相对 MS-FLOW 为 7/9，相对 TStruct 的可比任务为 3/7。由于论文之间的输入长度、切分和起点不同，这些数字应标注为跨论文参考，不能写成统一协议下超过全部最新 SOTA。</p>
+<p>论文主文适合比较 EvoWorld 与 WorldState 统一接口 的逐任务等价性，再比较同协议内部消融，最后报告公开论文的参考数字。已有存档中，EvoWorld 相对 CARNet 任务级双指标胜出 8/9，相对 MS-FLOW 为 7/9，相对 TStruct 的可比任务为 3/7。由于论文之间的输入长度、切分和起点不同，这些数字应标注为跨论文参考，不能写成统一协议下超过全部最新 SOTA。</p>
 <h2>复现</h2>
 <pre>python -B -m evoworld_lean verify
 python -B -m unittest discover -s tests -v

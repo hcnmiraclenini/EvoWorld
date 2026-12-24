@@ -2,9 +2,9 @@
 
 ## Material identity
 
-- Repository: `EvoWorld Unified World State`
+- Repository: `EvoWorld`
 - Scope: independent repository only
-- Frozen model: EvoWorld Lean inference bundle
+- Frozen model: EvoWorld inference bundle
 - Archived weight files: 28, SHA-256 checked
 - Primary metrics: MSE, MAE, 12-step level error, 12-step wave error
 - Origin archive: `evidence/origins/*.npz`

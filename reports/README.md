@@ -21,6 +21,6 @@ Regenerate the new figures with `python -B tools/icml_figures.py`.
   locked post-boundary run. The run remains `NOT_RUN` until new raw rows are
   supplied.
 
-## Frozen Lean archive
+## 历史冻结评估
 
-`report.html`, `report.pdf`, `explore.html`, `comparison.csv` and the older figures document the previously frozen Lean evaluation. They are retained as provenance. They are not the primary Unified World State submission report and should be moved under an `archive/` directory for a final paper-only release.
+`report.html`, `report.pdf`, `explore.html`, `comparison.csv` and the older figures document the 此前冻结评估. They are retained as provenance. They are not the EvoWorld 主报告 and should be moved under an `archive/` directory for a final paper-only release.
