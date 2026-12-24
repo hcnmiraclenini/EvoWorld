@@ -1,8 +1,8 @@
 {
   "schema": "evoworld-reproducibility-v1",
-  "generated_utc": "2026-12-24T05:12:25.801995+00:00",
+  "generated_utc": "2026-12-24T05:14:53.536476+00:00",
   "repository": "EvoWorld Unified World State",
-  "git_commit": "75d36096234e0f0955cb1b9f27edbf4ccdb32a12",
+  "git_commit": "c905b6dc4a95314e34668c3972e0b286807861b4",
   "source_checkout_scope": true,
   "full_training_reproduction": false,
   "python": "3.9.16 (main, Mar  8 2023, 10:39:24) [MSC v.1916 64 bit (AMD64)]",
@@ -298,7 +298,7 @@
   "commands_run": [
     {
       "command": "D:\\Anaconda\\python.exe -B -m evoworld_lean verify",
-      "started_utc": "2026-12-24T05:12:31.440698+00:00",
+      "started_utc": "2026-12-24T05:14:59.111624+00:00",
       "returncode": 0,
       "status": "pass",
       "stdout_tail": "EvoWorld Lean: 28 files verified\n",
@@ -306,15 +306,15 @@
     },
     {
       "command": "D:\\Anaconda\\python.exe -B -m unittest discover -s tests -v",
-      "started_utc": "2026-12-24T05:12:37.166891+00:00",
+      "started_utc": "2026-12-24T05:15:04.668175+00:00",
       "returncode": 0,
       "status": "pass",
       "stdout_tail": "",
-      "stderr_tail": "test_component_identity (test_causal.CausalTests) ... ok\ntest_exact_boundary (test_causal.CausalTests) ... ok\ntest_future_perturbation (test_causal.CausalTests) ... ok\ntest_vectorized_matches_sequential (test_causal.CausalTests) ... ok\ntest_independent_readout (test_geometry.Geometry) ... ok\ntest_orthogonal (test_geometry.Geometry) ... ok\ntest_future_changes_cannot_change_prediction (test_inference.EndToEnd) ... ok\ntest_start_update (test_inference.EndToEnd) ... ok\ntest_feedback_exact_maturity (test_pruning.Pruning) ... ok\ntest_level_and_shape (test_pruning.Pruning) ... ok\ntest_removed (test_pruning.Pruning) ... ok\ntest_api_shape (test_world_model.WorldFacadeTests) ... ok\ntest_state_before_start (test_world_model.WorldFacadeTests) ... ok\ntest_future_perturbation_does_not_change_forecast (test_world_state.WorldStateContract) ... ok\ntest_start_and_updates_match_bitwise (test_world_state.WorldStateContract) ... ok\n\n----------------------------------------------------------------------\nRan 15 tests in 37.718s\n\nOK\n"
+      "stderr_tail": "test_component_identity (test_causal.CausalTests) ... ok\ntest_exact_boundary (test_causal.CausalTests) ... ok\ntest_future_perturbation (test_causal.CausalTests) ... ok\ntest_vectorized_matches_sequential (test_causal.CausalTests) ... ok\ntest_independent_readout (test_geometry.Geometry) ... ok\ntest_orthogonal (test_geometry.Geometry) ... ok\ntest_future_changes_cannot_change_prediction (test_inference.EndToEnd) ... ok\ntest_start_update (test_inference.EndToEnd) ... ok\ntest_feedback_exact_maturity (test_pruning.Pruning) ... ok\ntest_level_and_shape (test_pruning.Pruning) ... ok\ntest_removed (test_pruning.Pruning) ... ok\ntest_api_shape (test_world_model.WorldFacadeTests) ... ok\ntest_state_before_start (test_world_model.WorldFacadeTests) ... ok\ntest_future_perturbation_does_not_change_forecast (test_world_state.WorldStateContract) ... ok\ntest_start_and_updates_match_bitwise (test_world_state.WorldStateContract) ... ok\n\n----------------------------------------------------------------------\nRan 15 tests in 37.452s\n\nOK\n"
     },
     {
       "command": "D:\\Anaconda\\python.exe -B tools/check_records.py",
-      "started_utc": "2026-12-24T05:13:20.077429+00:00",
+      "started_utc": "2026-12-24T05:15:47.167233+00:00",
       "returncode": 0,
       "status": "pass",
       "stdout_tail": "精简版 Lean [0.24661072 0.28381436 0.15980973 0.08680099] [('Envelope', 4, 9), ('CARNet', 8, 9), ('MS-FLOW', 7, 9), ('TStruct', 3, 7)]\n单策略 · 均值优先 [0.24643799 0.28369187 0.15964011 0.08679789] [('Envelope', 4, 9), ('CARNet', 8, 9), ('MS-FLOW', 7, 9), ('TStruct', 3, 7)]\n高精度存档 · 四项不退 [0.24633183 0.28360636 0.15954311 0.08678872] [('Envelope', 4, 9), ('CARNet', 8, 9), ('MS-FLOW', 7, 9), ('TStruct', 3, 7)]\n最低 MSE 存档 [0.24632432 0.28357476 0.1595167  0.08680762] [('Envelope', 4, 9), ('CARNet', 8, 9), ('MS-FLOW', 7, 9), ('TStruct', 3, 7)]\n最低 MAE 记录 [0.24638054 0.2835739  0.15958607 0.08679447] [('Envelope', 4, 9), ('CARNet', 8, 9), ('MS-FLOW', 7, 9), ('TStruct', 3, 7)]\nRecorded archives checked. Guarded single-policy rows: 8\n",
