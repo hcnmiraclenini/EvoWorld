@@ -6,6 +6,7 @@ from pathlib import Path
 import numpy as np
 import torch
 from .engine.stream import EvoWorldDual, WEIGHTS
+from .config import RUNTIME_POLICY
 from .engine.base.features import PER
 from .history import bank, decompose, fit_year
 from .feedback import Feedback, blend, SOURCES, COMPONENTS
@@ -24,7 +25,7 @@ class EvoWorldLean:
         if task not in TASKS:
             raise ValueError(f"Unknown task {task!r}. Choose from {TASKS}")
         self.task = task
-        self._engine = EvoWorldDual(task, policy="Dual")
+        self._engine = EvoWorldDual(task, policy=RUNTIME_POLICY)
         self.horizons = self._engine.horizons
         self.spans = tuple(zip((0,) + self.horizons, self.horizons))
         self.channels = self._engine.c

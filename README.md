@@ -48,11 +48,12 @@
 | [history.py](evoworld_lean/history.py) | 多尺度、周期、低秩分块历史参照 |
 | [geometry.py](evoworld_lean/geometry.py) · [feedback.py](evoworld_lean/feedback.py) | 分量投影、已到期的块级更新与受限修正 |
 
-## 无原始数据也能复核
+## 冻结结果与安装复核
 
 在仓库根目录执行。依赖见 requirements.txt。建议在独立 Python 环境执行。
 
 ```sh
+python -m pip install -e .
 python -m pip install -r requirements.txt
 python -B -m evoworld_lean verify
 python -B -m unittest discover -s tests -v
@@ -62,7 +63,9 @@ python -B tools/report.py
 python -B tools/explore.py
 ```
 
-这会核对 28 份权重、时间边界和 191,596 个起点与长度配对的聚合结果，生成报告 HTML、SVG、交互查表与 CSV。PDF 和 PNG 已随包提供。打印 PDF 使用 A4、无额外页边距、关闭页眉页脚、开启背景。若安装 Node，可运行 `node tools/test_explore.cjs`。研究包已有归档，脚本重建输出时请用工作副本。
+这会核对 28 份权重、时间边界和 191,596 个已封存起点与长度指标，生成报告 HTML、SVG、交互查表与 CSV。它重建的是已有结果表，不会从指标文件恢复原始观测并重新完成九任务全量推理。PDF 和 PNG 已随包提供。打印 PDF 使用 A4、无额外页边距、关闭页眉页脚、开启背景。若安装 Node，可运行 `node tools/test_explore.cjs`。研究包已有归档，脚本重建输出时请用工作副本。
+
+ICML 投稿前审计见 [ICML 2027 投稿前审稿报告](reports/icml2027_pre_submission_review.md) 和 [审计记录](audits/reproducibility_manifest.json)。本地统一图表由 `python -B tools/icml_figures.py` 生成。源代码安装入口由 `pyproject.toml` 提供，推理仍需要仓库根目录的 `weights/`。
 
 ## 用原始数据复评
 

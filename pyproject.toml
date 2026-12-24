@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "evoworld-unified-world-state"
+version = "0.1.0"
+description = "Frozen EvoWorld Lean inference and unified world-state facade"
+requires-python = ">=3.9"
+dependencies = [
+  "torch>=2.6,<3",
+  "numpy>=1.26,<3",
+  "pandas>=2.1,<4",
+]
+
+[project.scripts]
+evoworld-lean = "evoworld_lean.__main__:main"
+
+[tool.setuptools]
+include-package-data = true
+
+[tool.setuptools.packages.find]
+include = ["evoworld_lean*"]
+
+[tool.setuptools.package-data]
+evoworld_lean = ["datasets.json"]

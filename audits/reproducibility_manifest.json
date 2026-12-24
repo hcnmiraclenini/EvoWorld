@@ -1,0 +1,324 @@
+{
+  "schema": "evoworld-reproducibility-v1",
+  "generated_utc": "2026-12-24T05:12:25.801995+00:00",
+  "repository": "EvoWorld Unified World State",
+  "git_commit": "75d36096234e0f0955cb1b9f27edbf4ccdb32a12",
+  "source_checkout_scope": true,
+  "full_training_reproduction": false,
+  "python": "3.9.16 (main, Mar  8 2023, 10:39:24) [MSC v.1916 64 bit (AMD64)]",
+  "executable": "D:\\Anaconda\\python.exe",
+  "platform": "Windows-10-10.0.26300-SP0",
+  "distribution_versions": {
+    "torch": "2.5.1",
+    "numpy": "2.0.2",
+    "pandas": "2.3.3",
+    "setuptools": "69.5.1",
+    "pip": "26.0.1"
+  },
+  "runtime_module_versions": {
+    "torch": "2.7.0+cpu",
+    "numpy": "2.0.2",
+    "pandas": "2.3.3"
+  },
+  "torch_cuda": {
+    "version": "2.7.0+cpu",
+    "cuda_version": null,
+    "available": false,
+    "device_count": 0
+  },
+  "seeds": {
+    "joint_protocol": {
+      "model": "5527+s",
+      "memory": "9107+s",
+      "batch_order": "7241+s",
+      "training": "29+s",
+      "seeds": [
+        0,
+        1,
+        2
+      ]
+    },
+    "frozen_inference": "deterministic stateful replay, no online parameter training"
+  },
+  "data_fingerprints": {
+    "ETTh1": {
+      "scaled_sha256": "c74196998f461355d773da4f46544781344451ba3f229efb4276467b16a5c2c0",
+      "train_end": 8640,
+      "validation_end": 11520,
+      "test_end": 14400,
+      "channels": 7
+    },
+    "ETTh2": {
+      "scaled_sha256": "0c9b4ea4b58efb3b248d080038d91783d32e734c44bed8326bb5d2ad56619e48",
+      "train_end": 8640,
+      "validation_end": 11520,
+      "test_end": 14400,
+      "channels": 7
+    },
+    "ETTm1": {
+      "scaled_sha256": "3fceef4a598e9a40ba907e8e98f040b9085035a1aa23bc247e8f9664295bb1ce",
+      "train_end": 34560,
+      "validation_end": 46080,
+      "test_end": 57600,
+      "channels": 7
+    },
+    "ETTm2": {
+      "scaled_sha256": "e41c020b7ec821a3e442b05b6b43bb27783f8beb16132e56930cc53459df8c1a",
+      "train_end": 34560,
+      "validation_end": 46080,
+      "test_end": 57600,
+      "channels": 7
+    },
+    "Weather": {
+      "scaled_sha256": "b33c7bc9e4663da92742d13220d71ecc3bd3d2afb72b8b05bdb0bef62c7329d0",
+      "train_end": 36887,
+      "validation_end": 42156,
+      "test_end": 52696,
+      "channels": 21
+    },
+    "Electricity": {
+      "scaled_sha256": "afc9a21562e0029b61abb8955ae8bee8cf9925c031ee6f4073ba4cfeb99a213a",
+      "train_end": 18412,
+      "validation_end": 21042,
+      "test_end": 26304,
+      "channels": 321
+    },
+    "Traffic": {
+      "scaled_sha256": "eff6a662fe1726fe6b9189c3e55c24fb8a407b8bcce27b5ffa38cad26af235f3",
+      "train_end": 12280,
+      "validation_end": 14034,
+      "test_end": 17544,
+      "channels": 862
+    },
+    "PEMS03": {
+      "scaled_sha256": "3107e55c60ea1f2f782e3f78d315364964ce1547b6e7b5b24ce0b17ca1757ac0",
+      "train_end": 15724,
+      "validation_end": 20966,
+      "test_end": 26208,
+      "channels": 358
+    },
+    "PEMS08": {
+      "scaled_sha256": "91bc354285755780a3547e6cb51aa876c6a19f34fc78aef45af94dd86aa5a98f",
+      "train_end": 10713,
+      "validation_end": 14284,
+      "test_end": 17856,
+      "channels": 170
+    }
+  },
+  "weights": {
+    "weights/ETTh1.K.npz": {
+      "expected_sha256": "fca609ea649e3df8d7e4b275ca69da7e8570d3e0acf27b1cd6bcef8ab153f3eb",
+      "observed_sha256": "fca609ea649e3df8d7e4b275ca69da7e8570d3e0acf27b1cd6bcef8ab153f3eb",
+      "bytes": 391146,
+      "match": true
+    },
+    "weights/ETTh1.fit.npz": {
+      "expected_sha256": "b6229901f72a2aee29e99d379f2c8d8d3fed458ebf73d65a4fa7d9f7db428019",
+      "observed_sha256": "b6229901f72a2aee29e99d379f2c8d8d3fed458ebf73d65a4fa7d9f7db428019",
+      "bytes": 1664236,
+      "match": true
+    },
+    "weights/ETTh1.pt": {
+      "expected_sha256": "63a1e717411e0303c5e31ac66c92186f8df7a06ed9ec96f1fa7fce0703413433",
+      "observed_sha256": "63a1e717411e0303c5e31ac66c92186f8df7a06ed9ec96f1fa7fce0703413433",
+      "bytes": 15579771,
+      "match": true
+    },
+    "weights/ETTh2.K.npz": {
+      "expected_sha256": "4916a46d0e438e01b205f052182e29dfb2b3b578e5a7d46d0fa63a9f70e044e0",
+      "observed_sha256": "4916a46d0e438e01b205f052182e29dfb2b3b578e5a7d46d0fa63a9f70e044e0",
+      "bytes": 391146,
+      "match": true
+    },
+    "weights/ETTh2.fit.npz": {
+      "expected_sha256": "18d3b4193120b3a763b565191666d82d0331adc417b0af403792cb19549c0dd6",
+      "observed_sha256": "18d3b4193120b3a763b565191666d82d0331adc417b0af403792cb19549c0dd6",
+      "bytes": 1664236,
+      "match": true
+    },
+    "weights/ETTh2.pt": {
+      "expected_sha256": "997764548b5da79a6c42d00197c1507a078d5ae91ab193a278127c95a3b41c3e",
+      "observed_sha256": "997764548b5da79a6c42d00197c1507a078d5ae91ab193a278127c95a3b41c3e",
+      "bytes": 15579579,
+      "match": true
+    },
+    "weights/ETTm1.K.npz": {
+      "expected_sha256": "e76e5c498d037c22a7984ec999f17bc1a972de0198f3973e0bba696585feb97e",
+      "observed_sha256": "e76e5c498d037c22a7984ec999f17bc1a972de0198f3973e0bba696585feb97e",
+      "bytes": 391146,
+      "match": true
+    },
+    "weights/ETTm1.fit.npz": {
+      "expected_sha256": "d53f4deb4705f2e7186871f6efe6805d04f66ca8ab33fc33ddd2f93d8b44da5f",
+      "observed_sha256": "d53f4deb4705f2e7186871f6efe6805d04f66ca8ab33fc33ddd2f93d8b44da5f",
+      "bytes": 1549036,
+      "match": true
+    },
+    "weights/ETTm1.pt": {
+      "expected_sha256": "29485b5f0bb73a2d8171be2b43541b4a922f5f29efbc74a7b62ebd93a6f17e88",
+      "observed_sha256": "29485b5f0bb73a2d8171be2b43541b4a922f5f29efbc74a7b62ebd93a6f17e88",
+      "bytes": 21275133,
+      "match": true
+    },
+    "weights/ETTm2.K.npz": {
+      "expected_sha256": "645abffb3a6f9570297ee2911c8f654d797df72abe95fd722df3b581386c1e01",
+      "observed_sha256": "645abffb3a6f9570297ee2911c8f654d797df72abe95fd722df3b581386c1e01",
+      "bytes": 391146,
+      "match": true
+    },
+    "weights/ETTm2.fit.npz": {
+      "expected_sha256": "0194c30765a7822a30e98e1f87beb9a12862b14cbe501bf92fd212a3caf60aba",
+      "observed_sha256": "0194c30765a7822a30e98e1f87beb9a12862b14cbe501bf92fd212a3caf60aba",
+      "bytes": 1549036,
+      "match": true
+    },
+    "weights/ETTm2.pt": {
+      "expected_sha256": "fe676e5e554ac4443bd086a1d7750d742470153ee652656fbb86e441785abda2",
+      "observed_sha256": "fe676e5e554ac4443bd086a1d7750d742470153ee652656fbb86e441785abda2",
+      "bytes": 21275005,
+      "match": true
+    },
+    "weights/Electricity.K.npz": {
+      "expected_sha256": "988bbd290400c4f47e29ed13ac3120790bec335450305b11b3729ce7a7f56c4d",
+      "observed_sha256": "988bbd290400c4f47e29ed13ac3120790bec335450305b11b3729ce7a7f56c4d",
+      "bytes": 17914858,
+      "match": true
+    },
+    "weights/Electricity.fit.npz": {
+      "expected_sha256": "cd936df50a3ba7077bdc28980469b3bccf1d47277ffabf1817988fa6514105f5",
+      "observed_sha256": "cd936df50a3ba7077bdc28980469b3bccf1d47277ffabf1817988fa6514105f5",
+      "bytes": 1729548,
+      "match": true
+    },
+    "weights/Electricity.pt": {
+      "expected_sha256": "91c544186afc7844b4e5238d0f0c681262437be876eaa66c5bad32cf3c75fa90",
+      "observed_sha256": "91c544186afc7844b4e5238d0f0c681262437be876eaa66c5bad32cf3c75fa90",
+      "bytes": 12577725,
+      "match": true
+    },
+    "weights/EvoWorld.pt": {
+      "expected_sha256": "49f4f08f18d6eb58aefb5e95b65b05e2faa1016fc14e123e8e91466b8637e0cd",
+      "observed_sha256": "49f4f08f18d6eb58aefb5e95b65b05e2faa1016fc14e123e8e91466b8637e0cd",
+      "bytes": 265785993,
+      "match": true
+    },
+    "weights/PEMS03.K.npz": {
+      "expected_sha256": "5e4e24c7a7ce1cb23173c6a69b17273bc092b09637b3664fd609414a3c559b83",
+      "observed_sha256": "5e4e24c7a7ce1cb23173c6a69b17273bc092b09637b3664fd609414a3c559b83",
+      "bytes": 4582890,
+      "match": true
+    },
+    "weights/PEMS03.fit.npz": {
+      "expected_sha256": "bb66468fef0bdaaff60a8f1fda7eeeb14f23b8a34b2e2dbf38428f1f22c1f97d",
+      "observed_sha256": "bb66468fef0bdaaff60a8f1fda7eeeb14f23b8a34b2e2dbf38428f1f22c1f97d",
+      "bytes": 137332,
+      "match": true
+    },
+    "weights/PEMS03.pt": {
+      "expected_sha256": "95180e7cd46d3d25971f9abf3eba3f31e4e63892d8f389fa5ec6b8aaaa83e7ad",
+      "observed_sha256": "95180e7cd46d3d25971f9abf3eba3f31e4e63892d8f389fa5ec6b8aaaa83e7ad",
+      "bytes": 21701691,
+      "match": true
+    },
+    "weights/PEMS08.K.npz": {
+      "expected_sha256": "98836fca27ed75644d7750bb6e7b5d26998ec6f4f1b84ad775671c232a855b67",
+      "observed_sha256": "98836fca27ed75644d7750bb6e7b5d26998ec6f4f1b84ad775671c232a855b67",
+      "bytes": 2176490,
+      "match": true
+    },
+    "weights/PEMS08.fit.npz": {
+      "expected_sha256": "74395a937dcb4ff3b78f1d6f3f58c1e2ee159fbe696efe95aadbafc29f908dbc",
+      "observed_sha256": "74395a937dcb4ff3b78f1d6f3f58c1e2ee159fbe696efe95aadbafc29f908dbc",
+      "bytes": 127556,
+      "match": true
+    },
+    "weights/PEMS08.pt": {
+      "expected_sha256": "9e0aea7c330c6be92bf4292eafa23c94defd23bcc1bedddd58d806c6e5a5a229",
+      "observed_sha256": "9e0aea7c330c6be92bf4292eafa23c94defd23bcc1bedddd58d806c6e5a5a229",
+      "bytes": 18120315,
+      "match": true
+    },
+    "weights/Traffic.K.npz": {
+      "expected_sha256": "1c0aade7edd3d7d9959d9bf6d450fc93ce227b0fa387720e41c070363f3e420e",
+      "observed_sha256": "1c0aade7edd3d7d9959d9bf6d450fc93ce227b0fa387720e41c070363f3e420e",
+      "bytes": 48106986,
+      "match": true
+    },
+    "weights/Traffic.fit.npz": {
+      "expected_sha256": "7d56952316794a39acd045c6c16885fca2ccc4b183bd2068785955286f5dfb50",
+      "observed_sha256": "7d56952316794a39acd045c6c16885fca2ccc4b183bd2068785955286f5dfb50",
+      "bytes": 1842076,
+      "match": true
+    },
+    "weights/Traffic.pt": {
+      "expected_sha256": "a0016c7646768661b4479e951ff8bc57a511ca64e8767e3293df99a29a8623a9",
+      "observed_sha256": "a0016c7646768661b4479e951ff8bc57a511ca64e8767e3293df99a29a8623a9",
+      "bytes": 16328509,
+      "match": true
+    },
+    "weights/Weather.K.npz": {
+      "expected_sha256": "7a00bb6ffd072b07a2d162c009a9ea791ce045c6004650c5ee84562448f64558",
+      "observed_sha256": "7a00bb6ffd072b07a2d162c009a9ea791ce045c6004650c5ee84562448f64558",
+      "bytes": 1172458,
+      "match": true
+    },
+    "weights/Weather.fit.npz": {
+      "expected_sha256": "39cd407cfaf36bd55709245fa7228e7a6816570bba8a19c67e2cbbdabb98bda6",
+      "observed_sha256": "39cd407cfaf36bd55709245fa7228e7a6816570bba8a19c67e2cbbdabb98bda6",
+      "bytes": 1770828,
+      "match": true
+    },
+    "weights/Weather.pt": {
+      "expected_sha256": "5a5a265fcffdeeba0574f98578dd319d5adb00908347e09f6a5f0cace111280d",
+      "observed_sha256": "5a5a265fcffdeeba0574f98578dd319d5adb00908347e09f6a5f0cace111280d",
+      "bytes": 28422771,
+      "match": true
+    }
+  },
+  "commands": [
+    "python -m pip install -e .",
+    "python -B -m evoworld_lean verify",
+    "python -B -m unittest discover -s tests -v",
+    "python -B tools/check_records.py",
+    "python -B tools/figures.py",
+    "python -B tools/report.py",
+    "python -B -m evoworld_lean evaluate --task ETTh1 --input data/ETTh1.csv --output etth1_eval.csv --limit 3"
+  ],
+  "known_limits": [
+    "Raw nine-dataset files are not shipped. Full evaluate/replay needs paths.json and original CSV/NPZ files.",
+    "The final Lean training and model-selection pipeline is not shipped as a complete executable chain.",
+    "Requirements are ranges rather than a lock file. This record is the tested environment snapshot.",
+    "The public-baseline table mixes paper protocols and is descriptive, not a unified fair re-run."
+  ],
+  "installation_checks": {
+    "editable_no_build_isolation": "pass in the audited source checkout",
+    "editable_with_build_isolation": "not completed in the sandbox because build dependency download was blocked by DNS",
+    "wheel_weight_bundle": "not self-contained because root weights/ are not package data"
+  },
+  "commands_run": [
+    {
+      "command": "D:\\Anaconda\\python.exe -B -m evoworld_lean verify",
+      "started_utc": "2026-12-24T05:12:31.440698+00:00",
+      "returncode": 0,
+      "status": "pass",
+      "stdout_tail": "EvoWorld Lean: 28 files verified\n",
+      "stderr_tail": ""
+    },
+    {
+      "command": "D:\\Anaconda\\python.exe -B -m unittest discover -s tests -v",
+      "started_utc": "2026-12-24T05:12:37.166891+00:00",
+      "returncode": 0,
+      "status": "pass",
+      "stdout_tail": "",
+      "stderr_tail": "test_component_identity (test_causal.CausalTests) ... ok\ntest_exact_boundary (test_causal.CausalTests) ... ok\ntest_future_perturbation (test_causal.CausalTests) ... ok\ntest_vectorized_matches_sequential (test_causal.CausalTests) ... ok\ntest_independent_readout (test_geometry.Geometry) ... ok\ntest_orthogonal (test_geometry.Geometry) ... ok\ntest_future_changes_cannot_change_prediction (test_inference.EndToEnd) ... ok\ntest_start_update (test_inference.EndToEnd) ... ok\ntest_feedback_exact_maturity (test_pruning.Pruning) ... ok\ntest_level_and_shape (test_pruning.Pruning) ... ok\ntest_removed (test_pruning.Pruning) ... ok\ntest_api_shape (test_world_model.WorldFacadeTests) ... ok\ntest_state_before_start (test_world_model.WorldFacadeTests) ... ok\ntest_future_perturbation_does_not_change_forecast (test_world_state.WorldStateContract) ... ok\ntest_start_and_updates_match_bitwise (test_world_state.WorldStateContract) ... ok\n\n----------------------------------------------------------------------\nRan 15 tests in 37.718s\n\nOK\n"
+    },
+    {
+      "command": "D:\\Anaconda\\python.exe -B tools/check_records.py",
+      "started_utc": "2026-12-24T05:13:20.077429+00:00",
+      "returncode": 0,
+      "status": "pass",
+      "stdout_tail": "精简版 Lean [0.24661072 0.28381436 0.15980973 0.08680099] [('Envelope', 4, 9), ('CARNet', 8, 9), ('MS-FLOW', 7, 9), ('TStruct', 3, 7)]\n单策略 · 均值优先 [0.24643799 0.28369187 0.15964011 0.08679789] [('Envelope', 4, 9), ('CARNet', 8, 9), ('MS-FLOW', 7, 9), ('TStruct', 3, 7)]\n高精度存档 · 四项不退 [0.24633183 0.28360636 0.15954311 0.08678872] [('Envelope', 4, 9), ('CARNet', 8, 9), ('MS-FLOW', 7, 9), ('TStruct', 3, 7)]\n最低 MSE 存档 [0.24632432 0.28357476 0.1595167  0.08680762] [('Envelope', 4, 9), ('CARNet', 8, 9), ('MS-FLOW', 7, 9), ('TStruct', 3, 7)]\n最低 MAE 记录 [0.24638054 0.2835739  0.15958607 0.08679447] [('Envelope', 4, 9), ('CARNet', 8, 9), ('MS-FLOW', 7, 9), ('TStruct', 3, 7)]\nRecorded archives checked. Guarded single-policy rows: 8\n",
+      "stderr_tail": ""
+    }
+  ]
+}

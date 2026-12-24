@@ -1,7 +1,9 @@
 {
   "stage": "joint",
   "name": "single_withoutSafe_noNear+rank16+two",
-  "policy": "single",
+  "variant_name": "single_withoutSafe_noNear+rank16+two",
+  "runtime_policy": "Dual",
+  "legacy_policy_label": "single",
   "steps": 2,
   "removed": [
     "Safe",

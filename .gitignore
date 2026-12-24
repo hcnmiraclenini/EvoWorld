@@ -6,4 +6,5 @@ data/
 runs/
 check/
 normalized/
-
+*.egg-info/
+.audit_venv/
