@@ -1,0 +1,2 @@
+task,shards,channels,first,end_test,cases,scorer_gap,prefix_gap,feedback_gap,worker_seconds,seconds
+Weather,12,21,42156,52696,40820,7.216449660063518e-16,1.6093254089355469e-06,0.0,151.9597873687744,37.9570282921195

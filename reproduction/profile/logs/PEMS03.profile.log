@@ -1,0 +1,5 @@
+PEMS03 normalized data verified 3107e55c60ea1f2f782e3f78d315364964ce1547b6e7b5b24ce0b17ca1757ac0
+PEMS03 route 2.674846798181534
+PEMS03 pool 3.46392073482275
+PEMS03 checks [2.77555756e-16 9.53674316e-07 0.00000000e+00]
+PEMS03 MSE/MAE [0.09869959 0.19306175] {'task': 'PEMS03', 'shards': 12, 'channels': 358, 'first': 21062, 'end_test': 26208, 'cases': 5099, 'scorer_gap': 2.7755575615628914e-16, 'prefix_gap': 9.5367431640625e-07, 'feedback_gap': 0.0, 'worker_seconds': 604.3138041496277, 'seconds': 114.6499464660883}

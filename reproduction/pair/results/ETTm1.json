@@ -1,0 +1,110 @@
+{
+  "records": [
+    {
+      "model": "Lean",
+      "task": "ETTm1",
+      "H": 96,
+      "origins": 11425,
+      "arm": "single_withoutSafe_noNear+rank16+two",
+      "level12": 0.22615686423949444,
+      "wave12": 0.051368169452370285,
+      "MAE": 0.33179735916588854,
+      "MSE": 0.27752503369186493,
+      "levelH": 0.08036010898764614,
+      "waveH": 0.19716492470421737
+    },
+    {
+      "model": "Lean",
+      "task": "ETTm1",
+      "H": 192,
+      "origins": 11329,
+      "arm": "single_withoutSafe_noNear+rank16+two",
+      "level12": 0.2599945540415779,
+      "wave12": 0.053363790484774735,
+      "MAE": 0.35331021452173766,
+      "MSE": 0.313358344526351,
+      "levelH": 0.06707136288263578,
+      "waveH": 0.24628698164371696
+    },
+    {
+      "model": "Lean",
+      "task": "ETTm1",
+      "H": 336,
+      "origins": 11185,
+      "arm": "single_withoutSafe_noNear+rank16+two",
+      "level12": 0.2846329371590209,
+      "wave12": 0.055365796153153554,
+      "MAE": 0.37135290634001134,
+      "MSE": 0.33999873331217373,
+      "levelH": 0.05772873498831113,
+      "waveH": 0.2822699983238637
+    },
+    {
+      "model": "Lean",
+      "task": "ETTm1",
+      "H": 720,
+      "origins": 10801,
+      "arm": "single_withoutSafe_noNear+rank16+two",
+      "level12": 0.32305056602532767,
+      "wave12": 0.058349687637386356,
+      "MAE": 0.3982047296579499,
+      "MSE": 0.3814002536627166,
+      "levelH": 0.05573657228932876,
+      "waveH": 0.32566368137338764
+    },
+    {
+      "model": "MSE",
+      "task": "ETTm1",
+      "H": 96,
+      "origins": 11425,
+      "arm": "both_withoutAbsolute_noNear+rank16+two+noLimit",
+      "level12": 0.2262556647362647,
+      "wave12": 0.05137031211646526,
+      "MAE": 0.33180460639248827,
+      "MSE": 0.2776259768527298,
+      "levelH": 0.08033973281018755,
+      "waveH": 0.19728624404254244
+    },
+    {
+      "model": "MSE",
+      "task": "ETTm1",
+      "H": 192,
+      "origins": 11329,
+      "arm": "both_withoutAbsolute_noNear+rank16+two+noLimit",
+      "level12": 0.2602302652727911,
+      "wave12": 0.053367409440158185,
+      "MAE": 0.35341366852513256,
+      "MSE": 0.31359767471294886,
+      "levelH": 0.06716236579007132,
+      "waveH": 0.2464353089228784
+    },
+    {
+      "model": "MSE",
+      "task": "ETTm1",
+      "H": 336,
+      "origins": 11185,
+      "arm": "both_withoutAbsolute_noNear+rank16+two+noLimit",
+      "level12": 0.28496288173292916,
+      "wave12": 0.055366283920828735,
+      "MAE": 0.3714480148319791,
+      "MSE": 0.3403291656537581,
+      "levelH": 0.05800757648986503,
+      "waveH": 0.28232158916389205
+    },
+    {
+      "model": "MSE",
+      "task": "ETTm1",
+      "H": 720,
+      "origins": 10801,
+      "arm": "both_withoutAbsolute_noNear+rank16+two+noLimit",
+      "level12": 0.32412604165352504,
+      "wave12": 0.058361664918969915,
+      "MAE": 0.39856058857201154,
+      "MSE": 0.38248770657249437,
+      "levelH": 0.05599998328182028,
+      "waveH": 0.32648772329067405
+    }
+  ],
+  "max_scorer_gap": 2.498001805406602e-16,
+  "seconds": 15.65923972427845
+}

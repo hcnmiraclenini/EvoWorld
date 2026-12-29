@@ -1,0 +1,36 @@
+{
+  "dataset": "PEMS03",
+  "torch": "2.14.0",
+  "batch": 4,
+  "device": "cpu",
+  "ckpt": "long_term_forecast_PEMS03_96_48_adapt_20261225_full10_ConDyGNet_PEMS03_ftM_sl96_ll48_pl48_dm256_nh4_el2_dl1_df1024_fc3_ebtimeF_dtTrue_PEMS_adapt_full10_0",
+  "ckpt_sha256": "c767251c248b8a6eec32a14c4aed94c02448e17b78b3175d2d48455159f19634",
+  "model_sha256": "17fe8875efc7a82c1ffe606d1fe67d29bf47568472309d82e7d1b67bcc12c475",
+  "test_log_sha256": "4969c61bfa3768db174d2a11f25c82a4be0446f8fce0a38164a75584e0caef44",
+  "scaled_sha256": "3107e55c60ea1f2f782e3f78d315364964ce1547b6e7b5b24ce0b17ca1757ac0",
+  "adapt_vs_formal_maxdiff": 4.553794860839844e-05,
+  "first": 21062,
+  "last": 26160,
+  "count": 5099,
+  "old_count": 424,
+  "archived": [
+    0.11296318471431732,
+    0.22067490220069885
+  ],
+  "historical_cpu": [
+    0.11296315247519274,
+    0.22067479829118616
+  ],
+  "Lean_stride12": [
+    0.09760670854687994,
+    0.1930303704367476
+  ],
+  "Lean": [
+    0.09760474974462952,
+    0.19307260949123697
+  ],
+  "ConDyGNet": [
+    0.11315280142562112,
+    0.2210436992448346
+  ]
+}

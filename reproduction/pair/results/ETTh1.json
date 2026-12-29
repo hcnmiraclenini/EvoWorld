@@ -1,0 +1,110 @@
+{
+  "records": [
+    {
+      "model": "Lean",
+      "task": "ETTh1",
+      "H": 96,
+      "origins": 2785,
+      "arm": "single_withoutSafe_noNear+rank16+two",
+      "level12": 0.1746409356218306,
+      "wave12": 0.1828759365803213,
+      "MAE": 0.38393943020139426,
+      "MSE": 0.3575168722021517,
+      "levelH": 0.057612892108956,
+      "waveH": 0.2999039800931963
+    },
+    {
+      "model": "Lean",
+      "task": "ETTh1",
+      "H": 192,
+      "origins": 2689,
+      "arm": "single_withoutSafe_noNear+rank16+two",
+      "level12": 0.1981532036749154,
+      "wave12": 0.1959675236318331,
+      "MAE": 0.40771665247259253,
+      "MSE": 0.39412072730674785,
+      "levelH": 0.05806489695542202,
+      "waveH": 0.3360558303513262
+    },
+    {
+      "model": "Lean",
+      "task": "ETTh1",
+      "H": 336,
+      "origins": 2545,
+      "arm": "single_withoutSafe_noNear+rank16+two",
+      "level12": 0.21407649905871848,
+      "wave12": 0.20824353707679796,
+      "MAE": 0.42378032936806126,
+      "MSE": 0.42232003613551655,
+      "levelH": 0.05656259123926864,
+      "waveH": 0.3657574448962481
+    },
+    {
+      "model": "Lean",
+      "task": "ETTh1",
+      "H": 720,
+      "origins": 2161,
+      "arm": "single_withoutSafe_noNear+rank16+two",
+      "level12": 0.23513836265779955,
+      "wave12": 0.19621466970457643,
+      "MAE": 0.4494167753621396,
+      "MSE": 0.4313530323623769,
+      "levelH": 0.0660488198930576,
+      "waveH": 0.36530421246931916
+    },
+    {
+      "model": "MSE",
+      "task": "ETTh1",
+      "H": 96,
+      "origins": 2785,
+      "arm": "both_withoutAbsolute_noNear+rank16+two+noLimit",
+      "level12": 0.17445222513782266,
+      "wave12": 0.1828707248749708,
+      "MAE": 0.38387873183693616,
+      "MSE": 0.35732295001279435,
+      "levelH": 0.05756392739691629,
+      "waveH": 0.2997590226158773
+    },
+    {
+      "model": "MSE",
+      "task": "ETTh1",
+      "H": 192,
+      "origins": 2689,
+      "arm": "both_withoutAbsolute_noNear+rank16+two+noLimit",
+      "level12": 0.19805912074297705,
+      "wave12": 0.19600816439825822,
+      "MAE": 0.4076394656363941,
+      "MSE": 0.39406728514123507,
+      "levelH": 0.057983644044522976,
+      "waveH": 0.3360836410967136
+    },
+    {
+      "model": "MSE",
+      "task": "ETTh1",
+      "H": 336,
+      "origins": 2545,
+      "arm": "both_withoutAbsolute_noNear+rank16+two+noLimit",
+      "level12": 0.21340283461589207,
+      "wave12": 0.20824709945866446,
+      "MAE": 0.42337407873732275,
+      "MSE": 0.42164993407455653,
+      "levelH": 0.055834323408516365,
+      "waveH": 0.36581561066603985
+    },
+    {
+      "model": "MSE",
+      "task": "ETTh1",
+      "H": 720,
+      "origins": 2161,
+      "arm": "both_withoutAbsolute_noNear+rank16+two+noLimit",
+      "level12": 0.23189943967438512,
+      "wave12": 0.19619000774799586,
+      "MAE": 0.4475854875304225,
+      "MSE": 0.4280894474223801,
+      "levelH": 0.06326738632332778,
+      "waveH": 0.36482206109905346
+    }
+  ],
+  "max_scorer_gap": 3.3306690738754696e-16,
+  "seconds": 4.980188347399235
+}

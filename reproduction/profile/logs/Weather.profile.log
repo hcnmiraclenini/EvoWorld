@@ -1,0 +1,5 @@
+Weather normalized data verified b33c7bc9e4663da92742d13220d71ecc3bd3d2afb72b8b05bdb0bef62c7329d0
+Weather route 4.761512354016304
+Weather pool 7.853197693824768
+Weather checks [7.21644966e-16 1.60932541e-06 0.00000000e+00]
+Weather MSE/MAE [0.21090723 0.24902884] {'task': 'Weather', 'shards': 12, 'channels': 21, 'first': 42156, 'end_test': 52696, 'cases': 40820, 'scorer_gap': 7.216449660063518e-16, 'prefix_gap': 1.6093254089355469e-06, 'feedback_gap': 0.0, 'worker_seconds': 151.9597873687744, 'seconds': 37.9570282921195}

@@ -1,0 +1,110 @@
+{
+  "records": [
+    {
+      "model": "Lean",
+      "task": "Traffic",
+      "H": 96,
+      "origins": 3415,
+      "arm": "single_withoutSafe_noNear+rank16+two",
+      "level12": 0.10285319834569782,
+      "wave12": 0.25044741984601915,
+      "MAE": 0.23789880442260744,
+      "MSE": 0.3533006181917169,
+      "levelH": 0.03169245628104662,
+      "waveH": 0.32160816191066977
+    },
+    {
+      "model": "Lean",
+      "task": "Traffic",
+      "H": 192,
+      "origins": 3319,
+      "arm": "single_withoutSafe_noNear+rank16+two",
+      "level12": 0.11132257531824344,
+      "wave12": 0.2634039756345893,
+      "MAE": 0.2461318516164797,
+      "MSE": 0.3747265509528334,
+      "levelH": 0.026432089148003417,
+      "waveH": 0.3482944618048291
+    },
+    {
+      "model": "Lean",
+      "task": "Traffic",
+      "H": 336,
+      "origins": 3175,
+      "arm": "single_withoutSafe_noNear+rank16+two",
+      "level12": 0.11563600046153447,
+      "wave12": 0.27539071055634406,
+      "MAE": 0.25337808660300254,
+      "MSE": 0.39102671101787867,
+      "levelH": 0.021504847310128545,
+      "waveH": 0.3695218637077507
+    },
+    {
+      "model": "Lean",
+      "task": "Traffic",
+      "H": 720,
+      "origins": 2791,
+      "arm": "single_withoutSafe_noNear+rank16+two",
+      "level12": 0.12690693628825261,
+      "wave12": 0.2990158745075801,
+      "MAE": 0.2728456454147408,
+      "MSE": 0.42592281079583205,
+      "levelH": 0.02015201006899063,
+      "waveH": 0.4057708007268415
+    },
+    {
+      "model": "MSE",
+      "task": "Traffic",
+      "H": 96,
+      "origins": 3415,
+      "arm": "both_withoutAbsolute_noNear+rank16+two+noLimit",
+      "level12": 0.10271044413100656,
+      "wave12": 0.2505565112593907,
+      "MAE": 0.23769532214524558,
+      "MSE": 0.35326695539039793,
+      "levelH": 0.031563991073225606,
+      "waveH": 0.32170296431717166
+    },
+    {
+      "model": "MSE",
+      "task": "Traffic",
+      "H": 192,
+      "origins": 3319,
+      "arm": "both_withoutAbsolute_noNear+rank16+two+noLimit",
+      "level12": 0.1112888990786788,
+      "wave12": 0.26360234305029356,
+      "MAE": 0.24589588997320325,
+      "MSE": 0.37489124212897124,
+      "levelH": 0.02640881661616865,
+      "waveH": 0.34848242551280284
+    },
+    {
+      "model": "MSE",
+      "task": "Traffic",
+      "H": 336,
+      "origins": 3175,
+      "arm": "both_withoutAbsolute_noNear+rank16+two+noLimit",
+      "level12": 0.11561067592858959,
+      "wave12": 0.2755539225962039,
+      "MAE": 0.2531891898410393,
+      "MSE": 0.3911645985247954,
+      "levelH": 0.021487180313056325,
+      "waveH": 0.3696774182117374
+    },
+    {
+      "model": "MSE",
+      "task": "Traffic",
+      "H": 720,
+      "origins": 2791,
+      "arm": "both_withoutAbsolute_noNear+rank16+two+noLimit",
+      "level12": 0.127000278447159,
+      "wave12": 0.2990151337497556,
+      "MAE": 0.2727148084771968,
+      "MSE": 0.4260154121969146,
+      "levelH": 0.020217755012579372,
+      "waveH": 0.4057976571843345
+    }
+  ],
+  "max_scorer_gap": 3.552713678800501e-15,
+  "seconds": 129.48788760602474
+}

@@ -1,0 +1,5 @@
+ETTh1 normalized data verified c74196998f461355d773da4f46544781344451ba3f229efb4276467b16a5c2c0
+ETTh1 route 2.714379221200943
+ETTh1 pool 2.9230696856975555
+ETTh1 checks [4.44089210e-16 1.90734863e-06 0.00000000e+00]
+ETTh1 MSE/MAE [0.4013429  0.41475012] {'task': 'ETTh1', 'shards': 7, 'channels': 7, 'first': 11520, 'end_test': 14400, 'cases': 10180, 'scorer_gap': 4.440892098500626e-16, 'prefix_gap': 1.9073486328125e-06, 'feedback_gap': 0.0, 'worker_seconds': 14.240502119064331, 'seconds': 7.300192221999168}

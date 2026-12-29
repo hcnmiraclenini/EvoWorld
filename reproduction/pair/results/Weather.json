@@ -1,0 +1,110 @@
+{
+  "records": [
+    {
+      "model": "Lean",
+      "task": "Weather",
+      "H": 96,
+      "origins": 10445,
+      "arm": "single_withoutSafe_noNear+rank16+two",
+      "level12": 0.10463006436343646,
+      "wave12": 0.03506949565486134,
+      "MAE": 0.18776506681883456,
+      "MSE": 0.13969956001829692,
+      "levelH": 0.05755119376863166,
+      "waveH": 0.08214836624966587
+    },
+    {
+      "model": "Lean",
+      "task": "Weather",
+      "H": 192,
+      "origins": 10349,
+      "arm": "single_withoutSafe_noNear+rank16+two",
+      "level12": 0.145498893527268,
+      "wave12": 0.0352156786988593,
+      "MAE": 0.22847254129710948,
+      "MSE": 0.1807145722261283,
+      "levelH": 0.07395080289996755,
+      "waveH": 0.10676376932616101
+    },
+    {
+      "model": "Lean",
+      "task": "Weather",
+      "H": 336,
+      "origins": 10205,
+      "arm": "single_withoutSafe_noNear+rank16+two",
+      "level12": 0.19228078211104194,
+      "wave12": 0.035394373822466935,
+      "MAE": 0.2659214432427922,
+      "MSE": 0.22767515593350918,
+      "levelH": 0.09377938867065416,
+      "waveH": 0.13389576726285485
+    },
+    {
+      "model": "Lean",
+      "task": "Weather",
+      "H": 720,
+      "origins": 9821,
+      "arm": "single_withoutSafe_noNear+rank16+two",
+      "level12": 0.25399230588014166,
+      "wave12": 0.03584484706340265,
+      "MAE": 0.31396485159591697,
+      "MSE": 0.2898371529435439,
+      "levelH": 0.11292311659167358,
+      "waveH": 0.1769140363518699
+    },
+    {
+      "model": "MSE",
+      "task": "Weather",
+      "H": 96,
+      "origins": 10445,
+      "arm": "both_withoutAbsolute_noNear+rank16+two+noLimit",
+      "level12": 0.10460720927508006,
+      "wave12": 0.03506926059388859,
+      "MAE": 0.1876698562232637,
+      "MSE": 0.13967646986896864,
+      "levelH": 0.057511960336873974,
+      "waveH": 0.08216450953209481
+    },
+    {
+      "model": "MSE",
+      "task": "Weather",
+      "H": 192,
+      "origins": 10349,
+      "arm": "both_withoutAbsolute_noNear+rank16+two+noLimit",
+      "level12": 0.14557900949101035,
+      "wave12": 0.03521517829213998,
+      "MAE": 0.22850963977964575,
+      "MSE": 0.18079418778315032,
+      "levelH": 0.07398455084553439,
+      "waveH": 0.10680963693761544
+    },
+    {
+      "model": "MSE",
+      "task": "Weather",
+      "H": 336,
+      "origins": 10205,
+      "arm": "both_withoutAbsolute_noNear+rank16+two+noLimit",
+      "level12": 0.19256973549141382,
+      "wave12": 0.03539382358590971,
+      "MAE": 0.266093281149268,
+      "MSE": 0.22796355907732344,
+      "levelH": 0.09400549403730298,
+      "waveH": 0.1339580650400201
+    },
+    {
+      "model": "MSE",
+      "task": "Weather",
+      "H": 720,
+      "origins": 9821,
+      "arm": "both_withoutAbsolute_noNear+rank16+two+noLimit",
+      "level12": 0.25441428716721765,
+      "wave12": 0.0358443275869706,
+      "MAE": 0.3141424804969376,
+      "MSE": 0.2902586147541905,
+      "levelH": 0.11316269090516469,
+      "waveH": 0.1770959238490255
+    }
+  ],
+  "max_scorer_gap": 6.661338147750939e-16,
+  "seconds": 19.255731850862503
+}

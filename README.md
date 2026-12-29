@@ -4,6 +4,10 @@
 
 [17 页架构与实证报告](reports/report.pdf) · [网页版](reports/report.html) · [交互查表](reports/explore.html) · [逐长度明细](reports/comparison.csv) · [来源](SOURCES.md)
 
+[综合汇报](汇报_20261225/EvoWorld综合汇报.md) · [架构学习笔记](架构学习/README.md) · [三套冻结模型复现](reproduction/README.md)
+
+克隆后先安装 Git LFS，再执行 `git lfs pull`。权重文件通过 LFS 保存。原始数据 `data/` 未纳入 Git，需按下文自备。
+
 ![状态推演、历史参照、分量融合与到期反馈](reports/figures/architecture.png)
 
 ## 统一世界模型入口

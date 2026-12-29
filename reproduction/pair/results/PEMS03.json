@@ -1,0 +1,32 @@
+{
+  "records": [
+    {
+      "model": "Lean",
+      "task": "PEMS03",
+      "H": 48,
+      "origins": 5099,
+      "arm": "single_withoutSafe_noNear+rank16+two",
+      "level12": 0.0649375441860649,
+      "wave12": 0.03266720555877007,
+      "MAE": 0.19307260949142035,
+      "MSE": 0.09760474974483532,
+      "levelH": 0.04520639123646153,
+      "waveH": 0.0523983585083734
+    },
+    {
+      "model": "MSE",
+      "task": "PEMS03",
+      "H": 48,
+      "origins": 5099,
+      "arm": "both_withoutAbsolute_noNear+rank16+two+noLimit",
+      "level12": 0.0650033791347942,
+      "wave12": 0.0326511641902088,
+      "MAE": 0.1928359701851647,
+      "MSE": 0.09765454332500285,
+      "levelH": 0.045232693900540334,
+      "waveH": 0.05242184942446284
+    }
+  ],
+  "max_scorer_gap": 1.1102230246251565e-16,
+  "seconds": 42.06160940229893
+}

@@ -1,0 +1,131 @@
+{
+  "ETTh1": {
+    "columns": 7,
+    "end_train": 8640,
+    "end_val": 11520,
+    "first": 11520,
+    "end_test": 14400,
+    "scaled_sha256": "c74196998f461355d773da4f46544781344451ba3f229efb4276467b16a5c2c0",
+    "source_sha256": "f18de3ad269cef59bb07b5438d79bb3042d3be49bdeecf01c1cd6d29695ee066",
+    "horizons": [
+      96,
+      192,
+      336,
+      720
+    ]
+  },
+  "ETTh2": {
+    "columns": 7,
+    "end_train": 8640,
+    "end_val": 11520,
+    "first": 11520,
+    "end_test": 14400,
+    "scaled_sha256": "0c9b4ea4b58efb3b248d080038d91783d32e734c44bed8326bb5d2ad56619e48",
+    "source_sha256": "a3dc2c597b9218c7ce1cd55eb77b283fd459a1d09d753063f944967dd6b9218b",
+    "horizons": [
+      96,
+      192,
+      336,
+      720
+    ]
+  },
+  "ETTm1": {
+    "columns": 7,
+    "end_train": 34560,
+    "end_val": 46080,
+    "first": 46080,
+    "end_test": 57600,
+    "scaled_sha256": "3fceef4a598e9a40ba907e8e98f040b9085035a1aa23bc247e8f9664295bb1ce",
+    "source_sha256": "6ce1759b1a18e3328421d5d75fadcb316c449fcd7cec32820c8dafda71986c9e",
+    "horizons": [
+      96,
+      192,
+      336,
+      720
+    ]
+  },
+  "ETTm2": {
+    "columns": 7,
+    "end_train": 34560,
+    "end_val": 46080,
+    "first": 46080,
+    "end_test": 57600,
+    "scaled_sha256": "e41c020b7ec821a3e442b05b6b43bb27783f8beb16132e56930cc53459df8c1a",
+    "source_sha256": "db973ca252c6410a30d0469b13d696cf919648d0f3fd588c60f03fdbdbadd1fd",
+    "horizons": [
+      96,
+      192,
+      336,
+      720
+    ]
+  },
+  "Weather": {
+    "columns": 21,
+    "end_train": 36887,
+    "end_val": 42156,
+    "first": 42156,
+    "end_test": 52696,
+    "scaled_sha256": "b33c7bc9e4663da92742d13220d71ecc3bd3d2afb72b8b05bdb0bef62c7329d0",
+    "source_sha256": "34ee981d07313e51da2a50bb600072c8ae4a69cb4b0651f4cb93a069d7a2ba63",
+    "horizons": [
+      96,
+      192,
+      336,
+      720
+    ]
+  },
+  "Electricity": {
+    "columns": 321,
+    "end_train": 18412,
+    "end_val": 21042,
+    "first": 21042,
+    "end_test": 26304,
+    "scaled_sha256": "afc9a21562e0029b61abb8955ae8bee8cf9925c031ee6f4073ba4cfeb99a213a",
+    "source_sha256": "27df441414271f5d1f154d5a6f2892bec7b689bfb67d9c4bd17d72799ec851d8",
+    "horizons": [
+      96,
+      192,
+      336,
+      720
+    ]
+  },
+  "Traffic": {
+    "columns": 862,
+    "end_train": 12280,
+    "end_val": 14034,
+    "first": 14034,
+    "end_test": 17544,
+    "scaled_sha256": "eff6a662fe1726fe6b9189c3e55c24fb8a407b8bcce27b5ffa38cad26af235f3",
+    "source_sha256": "e1656906d3f736341f7eb4429ab3233111ff7e7760b7a41aa043b38ebab46762",
+    "horizons": [
+      96,
+      192,
+      336,
+      720
+    ]
+  },
+  "PEMS03": {
+    "columns": 358,
+    "end_train": 15724,
+    "end_val": 20966,
+    "first": 21062,
+    "end_test": 26208,
+    "scaled_sha256": "3107e55c60ea1f2f782e3f78d315364964ce1547b6e7b5b24ce0b17ca1757ac0",
+    "source_sha256": "34859517425eded66a0014db63de54b95d0428c38890741a1710ed4d3b043de8",
+    "horizons": [
+      48
+    ]
+  },
+  "PEMS08": {
+    "columns": 170,
+    "end_train": 10713,
+    "end_val": 14284,
+    "first": 14380,
+    "end_test": 17856,
+    "scaled_sha256": "91bc354285755780a3547e6cb51aa876c6a19f34fc78aef45af94dd86aa5a98f",
+    "source_sha256": "e1d03ce74e9fb79149e6e7c37c680214822c4a285baa2f42278cacabcd25c075",
+    "horizons": [
+      48
+    ]
+  }
+}

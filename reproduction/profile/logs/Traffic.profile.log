@@ -1,0 +1,5 @@
+Traffic normalized data verified eff6a662fe1726fe6b9189c3e55c24fb8a407b8bcce27b5ffa38cad26af235f3
+Traffic route 7.44148088991642
+Traffic pool 18.659706629812717
+Traffic checks [5.55111512e-16 1.43051147e-06 0.00000000e+00]
+Traffic MSE/MAE [0.38597084 0.25205563] {'task': 'Traffic', 'shards': 12, 'channels': 862, 'first': 14034, 'end_test': 17544, 'cases': 12700, 'scorer_gap': 5.551115123125783e-16, 'prefix_gap': 1.430511474609375e-06, 'feedback_gap': 0.0, 'worker_seconds': 1804.0083615779877, 'seconds': 170.55507507920265}

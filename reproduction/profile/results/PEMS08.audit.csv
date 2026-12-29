@@ -1,0 +1,2 @@
+task,shards,channels,first,end_test,cases,scorer_gap,prefix_gap,feedback_gap,worker_seconds,seconds
+PEMS08,12,170,14380,17856,3429,2.6645352591003757e-15,4.291534423828125e-06,0.0,215.92051100730896,42.759275771677494

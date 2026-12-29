@@ -1,0 +1,2 @@
+task,shards,channels,first,end_test,cases,scorer_gap,prefix_gap,feedback_gap,worker_seconds,seconds
+Electricity,12,321,21042,26304,19708,1.7763568394002505e-15,1.430511474609375e-06,0.0,1200.5518245697021,119.84167256206274

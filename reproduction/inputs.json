@@ -1,0 +1,149 @@
+{
+  "ETTh1": {
+    "file": "data/ETTh1.csv",
+    "bytes": 2589657,
+    "sha256": "f18de3ad269cef59bb07b5438d79bb3042d3be49bdeecf01c1cd6d29695ee066",
+    "sealed_container_sha256": "f18de3ad269cef59bb07b5438d79bb3042d3be49bdeecf01c1cd6d29695ee066",
+    "format_matches_seal": true,
+    "scaled_sha256": "c74196998f461355d773da4f46544781344451ba3f229efb4276467b16a5c2c0",
+    "rows_used": 14400,
+    "columns": 7,
+    "first": 11520,
+    "horizons": [
+      96,
+      192,
+      336,
+      720
+    ]
+  },
+  "ETTh2": {
+    "file": "data/ETTh2.csv",
+    "bytes": 2417960,
+    "sha256": "a3dc2c597b9218c7ce1cd55eb77b283fd459a1d09d753063f944967dd6b9218b",
+    "sealed_container_sha256": "a3dc2c597b9218c7ce1cd55eb77b283fd459a1d09d753063f944967dd6b9218b",
+    "format_matches_seal": true,
+    "scaled_sha256": "0c9b4ea4b58efb3b248d080038d91783d32e734c44bed8326bb5d2ad56619e48",
+    "rows_used": 14400,
+    "columns": 7,
+    "first": 11520,
+    "horizons": [
+      96,
+      192,
+      336,
+      720
+    ]
+  },
+  "ETTm1": {
+    "file": "data/ETTm1.csv",
+    "bytes": 10360719,
+    "sha256": "6ce1759b1a18e3328421d5d75fadcb316c449fcd7cec32820c8dafda71986c9e",
+    "sealed_container_sha256": "6ce1759b1a18e3328421d5d75fadcb316c449fcd7cec32820c8dafda71986c9e",
+    "format_matches_seal": true,
+    "scaled_sha256": "3fceef4a598e9a40ba907e8e98f040b9085035a1aa23bc247e8f9664295bb1ce",
+    "rows_used": 57600,
+    "columns": 7,
+    "first": 46080,
+    "horizons": [
+      96,
+      192,
+      336,
+      720
+    ]
+  },
+  "ETTm2": {
+    "file": "data/ETTm2.csv",
+    "bytes": 9677236,
+    "sha256": "db973ca252c6410a30d0469b13d696cf919648d0f3fd588c60f03fdbdbadd1fd",
+    "sealed_container_sha256": "db973ca252c6410a30d0469b13d696cf919648d0f3fd588c60f03fdbdbadd1fd",
+    "format_matches_seal": true,
+    "scaled_sha256": "e41c020b7ec821a3e442b05b6b43bb27783f8beb16132e56930cc53459df8c1a",
+    "rows_used": 57600,
+    "columns": 7,
+    "first": 46080,
+    "horizons": [
+      96,
+      192,
+      336,
+      720
+    ]
+  },
+  "Weather": {
+    "file": "data/weather.csv",
+    "bytes": 7235425,
+    "sha256": "34ee981d07313e51da2a50bb600072c8ae4a69cb4b0651f4cb93a069d7a2ba63",
+    "sealed_container_sha256": "34ee981d07313e51da2a50bb600072c8ae4a69cb4b0651f4cb93a069d7a2ba63",
+    "format_matches_seal": true,
+    "scaled_sha256": "b33c7bc9e4663da92742d13220d71ecc3bd3d2afb72b8b05bdb0bef62c7329d0",
+    "rows_used": 52696,
+    "columns": 21,
+    "first": 42156,
+    "horizons": [
+      96,
+      192,
+      336,
+      720
+    ]
+  },
+  "Electricity": {
+    "file": "data/electricity.csv",
+    "bytes": 95581762,
+    "sha256": "7e45845d54c5219bad0ae6bc1b5316cf8ff9cead5d33fa998a5a51c2e4a497ad",
+    "sealed_container_sha256": "27df441414271f5d1f154d5a6f2892bec7b689bfb67d9c4bd17d72799ec851d8",
+    "format_matches_seal": false,
+    "scaled_sha256": "afc9a21562e0029b61abb8955ae8bee8cf9925c031ee6f4073ba4cfeb99a213a",
+    "rows_used": 26304,
+    "columns": 321,
+    "first": 21042,
+    "horizons": [
+      96,
+      192,
+      336,
+      720
+    ]
+  },
+  "Traffic": {
+    "file": "data/traffic.csv",
+    "bytes": 136478119,
+    "sha256": "cb06463d56fa17d87f47027cd9389ceae82a69eddee51cdb61480e120dab0b16",
+    "sealed_container_sha256": "e1656906d3f736341f7eb4429ab3233111ff7e7760b7a41aa043b38ebab46762",
+    "format_matches_seal": false,
+    "scaled_sha256": "eff6a662fe1726fe6b9189c3e55c24fb8a407b8bcce27b5ffa38cad26af235f3",
+    "rows_used": 17544,
+    "columns": 862,
+    "first": 14034,
+    "horizons": [
+      96,
+      192,
+      336,
+      720
+    ]
+  },
+  "PEMS03": {
+    "file": "data/PEMS03.npz",
+    "bytes": 15800415,
+    "sha256": "34859517425eded66a0014db63de54b95d0428c38890741a1710ed4d3b043de8",
+    "sealed_container_sha256": "34859517425eded66a0014db63de54b95d0428c38890741a1710ed4d3b043de8",
+    "format_matches_seal": true,
+    "scaled_sha256": "3107e55c60ea1f2f782e3f78d315364964ce1547b6e7b5b24ce0b17ca1757ac0",
+    "rows_used": 26208,
+    "columns": 358,
+    "first": 21062,
+    "horizons": [
+      48
+    ]
+  },
+  "PEMS08": {
+    "file": "data/PEMS08.npz",
+    "bytes": 18525419,
+    "sha256": "e1d03ce74e9fb79149e6e7c37c680214822c4a285baa2f42278cacabcd25c075",
+    "sealed_container_sha256": "e1d03ce74e9fb79149e6e7c37c680214822c4a285baa2f42278cacabcd25c075",
+    "format_matches_seal": true,
+    "scaled_sha256": "91bc354285755780a3547e6cb51aa876c6a19f34fc78aef45af94dd86aa5a98f",
+    "rows_used": 17856,
+    "columns": 170,
+    "first": 14380,
+    "horizons": [
+      48
+    ]
+  }
+}

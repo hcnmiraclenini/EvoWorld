@@ -1,0 +1,219 @@
+Args in experiment:
+[1mBasic Config[0m
+  Task Name:          long_term_forecast  Is Training:        1                   
+  Model ID:           PEMS08_96_48_adapt_20261225_full10_gpu0Model:              ConDyGNet           
+
+[1mData Loader[0m
+  Data:               PEMS08              Root Path:          ./dataset/PEMS08/   
+  Data Path:          PEMS08.npz          Features:           M                   
+  Target:             OT                  Freq:               h                   
+  Checkpoints:        ./checkpoints_pems_full10_gpu0
+
+[1mForecasting Task[0m
+  Seq Len:            96                  Label Len:          48                  
+  Pred Len:           48                  Seasonal Patterns:  Monthly             
+  Inverse:            1                   
+
+[1mModel Parameters[0m
+  Top k:              0.3                 Num Kernels:        6                   
+  Enc In:             170                 Dec In:             170                 
+  C Out:              170                 d model:            256                 
+  n heads:            4                   e layers:           2                   
+  d layers:           1                   d FF:               1024                
+  Moving Avg:         25                  Factor:             3                   
+  Distil:             1                   Dropout:            0.3                 
+  Embed:              timeF               Activation:         gelu                
+  Output Attention:   0                   
+
+[1mRun Parameters[0m
+  Num Workers:        0                   Itr:                1                   
+  Train Epochs:       10                  Batch Size:         16                  
+  Patience:           3                   Learning Rate:      0.001               
+  Des:                PEMS_adapt_full10_gpu0Loss:               MSE                 
+  Lradj:              cosine              Use Amp:            0                   
+
+[1mGPU[0m
+  Use GPU:            1                   GPU:                0                   
+  Use Multi GPU:      0                   Devices:            0,1,2,3             
+
+[1mDe-stationary Projector Params[0m
+  P Hidden Dims:      128, 128            P Hidden Layers:    2                   
+
+Use GPU: cuda:0
+>>>>>>>start training : long_term_forecast_PEMS08_96_48_adapt_20261225_full10_gpu0_ConDyGNet_PEMS08_ftM_sl96_ll48_pl48_dm256_nh4_el2_dl1_df1024_fc3_ebtimeF_dtTrue_PEMS_adapt_full10_gpu0_0>>>>>>>>>>>>>>>>>>>>>>>>>>
+data file: ./dataset/PEMS08/PEMS08.npz
+train 10570
+data file: ./dataset/PEMS08/PEMS08.npz
+val 3428
+data file: ./dataset/PEMS08/PEMS08.npz
+test 285
+	iters: 100, epoch: 1 | loss: 0.7765259
+	speed: 0.1204s/iter; left time: 784.0403s
+	iters: 200, epoch: 1 | loss: 0.6828357
+	speed: 0.0775s/iter; left time: 497.0343s
+	iters: 300, epoch: 1 | loss: 0.7865340
+	speed: 0.0886s/iter; left time: 558.9280s
+	iters: 400, epoch: 1 | loss: 0.5932724
+	speed: 0.0877s/iter; left time: 544.9006s
+	iters: 500, epoch: 1 | loss: 0.7230710
+	speed: 0.0779s/iter; left time: 475.9579s
+	iters: 600, epoch: 1 | loss: 0.7931609
+	speed: 0.0893s/iter; left time: 536.6563s
+Epoch: 1 cost time: 57.12776017189026
+Epoch: 1, Steps: 661 | Train Loss: 0.7384762 Vali Loss: 0.2477856 Test Loss: 0.2571871
+Validation loss decreased (inf --> 0.247786).  Saving model ...
+Updating learning rate to 0.0009755282581475768
+	iters: 100, epoch: 2 | loss: 0.6364589
+	speed: 0.2286s/iter; left time: 1337.4434s
+	iters: 200, epoch: 2 | loss: 0.6574856
+	speed: 0.0873s/iter; left time: 502.0114s
+	iters: 300, epoch: 2 | loss: 0.6137121
+	speed: 0.0738s/iter; left time: 416.9042s
+	iters: 400, epoch: 2 | loss: 0.5586778
+	speed: 0.0864s/iter; left time: 479.6071s
+	iters: 500, epoch: 2 | loss: 0.5981365
+	speed: 0.0877s/iter; left time: 478.0335s
+	iters: 600, epoch: 2 | loss: 0.5745880
+	speed: 0.0755s/iter; left time: 403.9829s
+Epoch: 2 cost time: 54.965389251708984
+Epoch: 2, Steps: 661 | Train Loss: 0.6128423 Vali Loss: 0.1778343 Test Loss: 0.1734306
+Validation loss decreased (0.247786 --> 0.177834).  Saving model ...
+Updating learning rate to 0.0009045084971874737
+	iters: 100, epoch: 3 | loss: 0.5748619
+	speed: 0.2317s/iter; left time: 1202.2627s
+	iters: 200, epoch: 3 | loss: 0.5774267
+	speed: 0.0878s/iter; left time: 446.5710s
+	iters: 300, epoch: 3 | loss: 0.5819656
+	speed: 0.0876s/iter; left time: 436.8848s
+	iters: 400, epoch: 3 | loss: 0.5574077
+	speed: 0.0789s/iter; left time: 385.6356s
+	iters: 500, epoch: 3 | loss: 0.5124565
+	speed: 0.0836s/iter; left time: 400.2818s
+	iters: 600, epoch: 3 | loss: 0.5369812
+	speed: 0.0887s/iter; left time: 415.9975s
+Epoch: 3 cost time: 55.73673748970032
+Epoch: 3, Steps: 661 | Train Loss: 0.5600026 Vali Loss: 0.1641838 Test Loss: 0.1640090
+Validation loss decreased (0.177834 --> 0.164184).  Saving model ...
+Updating learning rate to 0.0007938926261462366
+	iters: 100, epoch: 4 | loss: 0.4997547
+	speed: 0.2282s/iter; left time: 1033.1450s
+	iters: 200, epoch: 4 | loss: 0.5911427
+	speed: 0.0754s/iter; left time: 333.8608s
+	iters: 300, epoch: 4 | loss: 0.5032429
+	speed: 0.0880s/iter; left time: 380.7040s
+	iters: 400, epoch: 4 | loss: 0.5106853
+	speed: 0.0892s/iter; left time: 377.2543s
+	iters: 500, epoch: 4 | loss: 0.5385911
+	speed: 0.0780s/iter; left time: 321.8325s
+	iters: 600, epoch: 4 | loss: 0.4731733
+	speed: 0.0863s/iter; left time: 347.5198s
+Epoch: 4 cost time: 55.84142851829529
+Epoch: 4, Steps: 661 | Train Loss: 0.5327882 Vali Loss: 0.1413894 Test Loss: 0.1350423
+Validation loss decreased (0.164184 --> 0.141389).  Saving model ...
+Updating learning rate to 0.0006545084971874737
+	iters: 100, epoch: 5 | loss: 0.5118465
+	speed: 0.2267s/iter; left time: 876.4961s
+	iters: 200, epoch: 5 | loss: 0.5275100
+	speed: 0.0893s/iter; left time: 336.5620s
+	iters: 300, epoch: 5 | loss: 0.5014807
+	speed: 0.0758s/iter; left time: 277.9519s
+	iters: 400, epoch: 5 | loss: 0.4986987
+	speed: 0.0870s/iter; left time: 310.4657s
+	iters: 500, epoch: 5 | loss: 0.5853999
+	speed: 0.0886s/iter; left time: 307.0313s
+	iters: 600, epoch: 5 | loss: 0.5248906
+	speed: 0.0812s/iter; left time: 273.3769s
+Epoch: 5 cost time: 56.0720751285553
+Epoch: 5, Steps: 661 | Train Loss: 0.5065995 Vali Loss: 0.1323915 Test Loss: 0.1334801
+Validation loss decreased (0.141389 --> 0.132392).  Saving model ...
+Updating learning rate to 0.0005
+	iters: 100, epoch: 6 | loss: 0.4501028
+	speed: 0.2220s/iter; left time: 711.5922s
+	iters: 200, epoch: 6 | loss: 0.4894416
+	speed: 0.0897s/iter; left time: 278.5661s
+	iters: 300, epoch: 6 | loss: 0.4845735
+	speed: 0.0881s/iter; left time: 264.8988s
+	iters: 400, epoch: 6 | loss: 0.4958375
+	speed: 0.0797s/iter; left time: 231.5958s
+	iters: 500, epoch: 6 | loss: 0.4462060
+	speed: 0.0872s/iter; left time: 244.8208s
+	iters: 600, epoch: 6 | loss: 0.4990373
+	speed: 0.0862s/iter; left time: 233.1948s
+Epoch: 6 cost time: 55.07532620429993
+Epoch: 6, Steps: 661 | Train Loss: 0.4885658 Vali Loss: 0.1248793 Test Loss: 0.1226486
+Validation loss decreased (0.132392 --> 0.124879).  Saving model ...
+Updating learning rate to 0.00034549150281252633
+	iters: 100, epoch: 7 | loss: 0.4845354
+	speed: 0.2259s/iter; left time: 574.8371s
+	iters: 200, epoch: 7 | loss: 0.4731523
+	speed: 0.0835s/iter; left time: 204.2012s
+	iters: 300, epoch: 7 | loss: 0.4974000
+	speed: 0.0854s/iter; left time: 200.1966s
+	iters: 400, epoch: 7 | loss: 0.4834726
+	speed: 0.0757s/iter; left time: 169.9972s
+	iters: 500, epoch: 7 | loss: 0.4223970
+	speed: 0.0829s/iter; left time: 177.8087s
+	iters: 600, epoch: 7 | loss: 0.4753251
+	speed: 0.0835s/iter; left time: 170.7022s
+Epoch: 7 cost time: 53.54098916053772
+Epoch: 7, Steps: 661 | Train Loss: 0.4734590 Vali Loss: 0.1193349 Test Loss: 0.1180891
+Validation loss decreased (0.124879 --> 0.119335).  Saving model ...
+Updating learning rate to 0.00020610737385376348
+	iters: 100, epoch: 8 | loss: 0.4795495
+	speed: 0.2244s/iter; left time: 422.7582s
+	iters: 200, epoch: 8 | loss: 0.4449276
+	speed: 0.0782s/iter; left time: 139.5721s
+	iters: 300, epoch: 8 | loss: 0.4570445
+	speed: 0.0782s/iter; left time: 131.6276s
+	iters: 400, epoch: 8 | loss: 0.4134777
+	speed: 0.0700s/iter; left time: 110.8336s
+	iters: 500, epoch: 8 | loss: 0.4565723
+	speed: 0.0605s/iter; left time: 89.7981s
+	iters: 600, epoch: 8 | loss: 0.4334361
+	speed: 0.0606s/iter; left time: 83.8018s
+Epoch: 8 cost time: 45.84507918357849
+Epoch: 8, Steps: 661 | Train Loss: 0.4608324 Vali Loss: 0.1153139 Test Loss: 0.1113552
+Validation loss decreased (0.119335 --> 0.115314).  Saving model ...
+Updating learning rate to 9.549150281252633e-05
+	iters: 100, epoch: 9 | loss: 0.4349271
+	speed: 0.1738s/iter; left time: 212.5347s
+	iters: 200, epoch: 9 | loss: 0.4852263
+	speed: 0.0601s/iter; left time: 67.5320s
+	iters: 300, epoch: 9 | loss: 0.4540628
+	speed: 0.0603s/iter; left time: 61.6742s
+	iters: 400, epoch: 9 | loss: 0.4729562
+	speed: 0.0602s/iter; left time: 55.5846s
+	iters: 500, epoch: 9 | loss: 0.4017841
+	speed: 0.0600s/iter; left time: 49.4089s
+	iters: 600, epoch: 9 | loss: 0.4616796
+	speed: 0.0602s/iter; left time: 43.5059s
+Epoch: 9 cost time: 39.351966381073
+Epoch: 9, Steps: 661 | Train Loss: 0.4533275 Vali Loss: 0.1127617 Test Loss: 0.1103939
+Validation loss decreased (0.115314 --> 0.112762).  Saving model ...
+Updating learning rate to 2.4471741852423235e-05
+	iters: 100, epoch: 10 | loss: 0.4454231
+	speed: 0.1529s/iter; left time: 85.9060s
+	iters: 200, epoch: 10 | loss: 0.4636450
+	speed: 0.0517s/iter; left time: 23.8679s
+	iters: 300, epoch: 10 | loss: 0.4521755
+	speed: 0.0529s/iter; left time: 19.1321s
+	iters: 400, epoch: 10 | loss: 0.4712292
+	speed: 0.0507s/iter; left time: 13.2835s
+	iters: 500, epoch: 10 | loss: 0.4220437
+	speed: 0.0527s/iter; left time: 8.5350s
+	iters: 600, epoch: 10 | loss: 0.4516632
+	speed: 0.0514s/iter; left time: 3.1842s
+Epoch: 10 cost time: 34.14366865158081
+Epoch: 10, Steps: 661 | Train Loss: 0.4489646 Vali Loss: 0.1117713 Test Loss: 0.1093278
+Validation loss decreased (0.112762 --> 0.111771).  Saving model ...
+Updating learning rate to 0.0
+>>>>>>>testing : long_term_forecast_PEMS08_96_48_adapt_20261225_full10_gpu0_ConDyGNet_PEMS08_ftM_sl96_ll48_pl48_dm256_nh4_el2_dl1_df1024_fc3_ebtimeF_dtTrue_PEMS_adapt_full10_gpu0_0<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<
+data file: ./dataset/PEMS08/PEMS08.npz
+test 285
+Traceback (most recent call last):
+  File "/root/data3/huangchanni/moe/ts_restart/时序系统调研/ConDyGNet_PEMS_adapt_20261225/run.py", line 190, in <module>
+    exp.test(setting)
+  File "/root/data3/huangchanni/moe/ts_restart/时序系统调研/ConDyGNet_PEMS_adapt_20261225/exp/exp_long_term_forecasting.py", line 244, in test
+    outputs = test_data.inverse_transform(outputs.squeeze(0)).reshape(shape)
+ValueError: cannot select an axis to squeeze out which has size not equal to one
+EXIT:1

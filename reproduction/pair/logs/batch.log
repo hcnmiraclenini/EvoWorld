@@ -1,0 +1,186 @@
+waiting for fresh backbone results ['ETTh1', 'ETTh2', 'ETTm1', 'ETTm2', 'Weather', 'Electricity', 'Traffic', 'PEMS03', 'PEMS08']
+begin ETTh2 2026-12-28 17:04:26
+routed ETTh2 1 shards, 7 workers 3.03
+channel block ETTh2 5 6 independent scorer gap 4.163336342344337e-17
+channel block ETTh2 2 3 independent scorer gap 5.551115123125783e-17
+channel block ETTh2 1 2 independent scorer gap 1.6653345369377348e-16
+channel block ETTh2 6 7 independent scorer gap 1.1102230246251565e-16
+channel block ETTh2 3 4 independent scorer gap 4.440892098500626e-16
+channel block ETTh2 0 1 independent scorer gap 8.326672684688674e-17
+channel block ETTh2 4 5 independent scorer gap 5.551115123125783e-16
+done ETTh2 seconds 5.1
+begin ETTh1 2026-12-28 17:05:01
+routed ETTh1 1 shards, 7 workers 2.74
+channel block ETTh1 2 3 independent scorer gap 2.220446049250313e-16
+channel block ETTh1 4 5 independent scorer gap 3.3306690738754696e-16
+channel block ETTh1 0 1 independent scorer gap 3.3306690738754696e-16
+channel block ETTh1 5 6 independent scorer gap 1.249000902703301e-16
+channel block ETTh1 6 7 independent scorer gap 8.326672684688674e-17
+channel block ETTh1 1 2 independent scorer gap 1.1102230246251565e-16
+channel block ETTh1 3 4 independent scorer gap 1.1102230246251565e-16
+done ETTh1 seconds 5.0
+begin ETTm2 2026-12-28 17:05:36
+routed ETTm2 2 shards, 7 workers 5.72
+channel block ETTm2 1 2 independent scorer gap 1.1102230246251565e-16
+channel block ETTm2 2 3 independent scorer gap 8.326672684688674e-17
+channel block ETTm2 5 6 independent scorer gap 2.7755575615628914e-17
+channel block ETTm2 3 4 independent scorer gap 2.7755575615628914e-16
+channel block ETTm2 0 1 independent scorer gap 1.1102230246251565e-16
+channel block ETTm2 6 7 independent scorer gap 1.6653345369377348e-16
+channel block ETTm2 4 5 independent scorer gap 1.6653345369377348e-16
+done ETTm2 seconds 14.2
+begin ETTm1 2026-12-28 17:05:50
+routed ETTm1 2 shards, 7 workers 5.66
+channel block ETTm1 4 5 independent scorer gap 1.8041124150158794e-16
+channel block ETTm1 0 1 independent scorer gap 2.220446049250313e-16
+channel block ETTm1 5 6 independent scorer gap 8.326672684688674e-17
+channel block ETTm1 2 3 independent scorer gap 2.498001805406602e-16
+channel block ETTm1 6 7 independent scorer gap 4.85722573273506e-17
+channel block ETTm1 1 2 independent scorer gap 2.0816681711721685e-16
+channel block ETTm1 3 4 independent scorer gap 1.1102230246251565e-16
+done ETTm1 seconds 15.7
+begin Weather 2026-12-28 17:06:16
+routed Weather 3 shards, 21 workers 5.51
+channel block Weather 13 14 independent scorer gap 3.3306690738754696e-16
+channel blockchannel block  WeatherWeather  16 17 independent scorer gap 7 8 independent scorer gap 4.163336342344337e-175.637851296924623e-17
+
+channel block Weather 0 1 independent scorer gap 1.850733108432756e-16
+channel block Weather 19 20 independent scorer gap 1.209969624493823e-16
+channel block Weather 9 10 independent scorer gap 2.441623292437356e-16
+channel block Weather 17 18 independent scorer gap 2.7755575615628914e-17
+channel block Weather 4 5 independent scorer gap 2.220446049250313e-16
+channel block Weather 11 12 independent scorer gap 3.469446951953614e-18
+channel block Weather 8 9 independent scorer gap 2.220446049250313e-16
+channel block Weather 2 3 independent scorer gap 2.220446049250313e-16
+channel block Weather 12 13 independent scorer gap 2.7755575615628914e-16
+channel block Weather 5 6 independent scorer gap 1.8995222061946038e-16
+channel block Weather 20 21 independent scorer gap 3.469446951953614e-18
+channel block Weather 6 7 independent scorer gap 2.220446049250313e-16
+channel block Weather 15 16 independent scorer gap 6.661338147750939e-16
+channel block Weather 3 4 independent scorer gap 1.6653345369377348e-16
+channel block Weather 18 19 independent scorer gap 4.163336342344337e-17
+channel block Weather 14 15 independent scorer gap 1.5612511283791264e-17
+channel block Weather 1 2 independent scorer gap 1.3877787807814457e-16
+channel block Weather 10 11 independent scorer gap 1.1102230246251565e-16
+done Weather seconds 19.3
+begin PEMS08 2026-12-28 17:07:56
+routed PEMS08 2 shards, 21 workers 2.67
+channel block PEMS08 8 16 independent scorer gap 5.551115123125783e-17
+channel block PEMS08 121 129 independent scorer gap 1.3877787807814457e-17
+channel block PEMS08 72 80 independent scorer gap 1.474514954580286e-17
+channel block PEMS08 40 48 independent scorer gap 2.7755575615628914e-17
+channel block PEMS08 56 64 independent scorer gap 5.551115123125783e-17
+channel block PEMS08 24 32 independent scorer gap 2.7755575615628914e-17
+channel block PEMS08 145 153 independent scorer gap 3.8163916471489756e-17
+channel block PEMS08 153 161 independent scorer gap 1.3877787807814457e-17
+channel block PEMS08 113 121 independent scorer gap 5.551115123125783e-17
+channel block PEMS08 0 8 independent scorer gap 5.551115123125783e-17
+channel block PEMS08 97 105 independent scorer gap 5.551115123125783e-17
+channel block PEMS08 105 113 independent scorer gap 2.7755575615628914e-17
+channel block PEMS08 80 89 independent scorer gap 3.8163916471489756e-17
+channel block PEMS08 129 137 independent scorer gap 5.551115123125783e-17
+channel block PEMS08 89 97 independent scorer gap 2.0816681711721685e-17
+channel block PEMS08 32 40 independent scorer gap 2.7755575615628914e-17
+channel block PEMS08 48 56 independent scorer gap 3.642919299551295e-17
+channel block PEMS08 16 24 independent scorer gap 5.551115123125783e-17
+channel block PEMS08 64 72 independent scorer gap 5.551115123125783e-17
+channel block PEMS08 137 145 independent scorer gap 6.938893903907228e-17
+channel block PEMS08 161 170 independent scorer gap 1.3877787807814457e-17
+done PEMS08 seconds 18.3
+begin Electricity 2026-12-28 17:09:29
+routed Electricity 1 shards, 21 workers 7.01
+channel block Electricity 30 45 independent scorer gap 1.1102230246251565e-16
+channel block Electricity 290 305 independent scorer gap 5.551115123125783e-17
+channel block Electricity 305 321 independent scorer gap 1.6653345369377348e-16
+channel block Electricity 0 15 independent scorer gap 1.4432899320127035e-15
+channel block Electricity 183 198 independent scorer gap 5.551115123125783e-17
+channel block Electricity 168 183 independent scorer gap 1.5959455978986625e-16
+channel block Electricity 244 259 independent scorer gap 8.326672684688674e-17
+channel block Electricity 76 91 independent scorer gap 1.1102230246251565e-16
+channel block Electricity 107 122 independent scorer gap 1.6653345369377348e-16
+channel block Electricity 15 30 independent scorer gap 1.1102230246251565e-16
+channel block Electricity 275 290 independent scorer gap 1.1102230246251565e-16
+channel block Electricity 137 152 independent scorer gap 8.326672684688674e-17
+channel block Electricity 214 229 independent scorer gap 5.551115123125783e-17
+channel block Electricity 229 244 independent scorer gap 1.1102230246251565e-16
+channel block Electricity 122 137 independent scorer gap 1.6653345369377348e-16
+channel block Electricity 152 168 independent scorer gap 5.551115123125783e-17
+channel block Electricity 61 76 independent scorer gap 8.326672684688674e-17
+channel block Electricity 45 61 independent scorer gap 5.551115123125783e-17
+channel block Electricity 259 275 independent scorer gap 5.551115123125783e-17
+channel block Electricity 198 214 independent scorer gap 8.326672684688674e-17
+channel block Electricity 91 107 independent scorer gap 2.7755575615628914e-17
+done Electricity seconds 88.0
+begin PEMS03 2026-12-28 17:10:57
+routed PEMS03 4 shards, 21 workers 3.19
+channel block PEMS03 51 68 independent scorer gap 2.7755575615628914e-17
+channel block PEMS03 34 51 independent scorer gap 7.37257477290143e-17
+channel block PEMS03 272 289 independent scorer gap 2.7755575615628914e-17
+channel block PEMS03 323 340 independent scorer gap 6.938893903907228e-17
+channel block PEMS03 119 136 independent scorer gap 2.7755575615628914e-17
+channel block PEMS03 153 170 independent scorer gap 2.7755575615628914e-17
+channel block PEMS03 136 153 independent scorer gap 8.326672684688674e-17
+channel block PEMS03 102 119 independent scorer gap 8.326672684688674e-17
+channel block PEMS03 238 255 independent scorer gap 4.163336342344337e-17
+channel block PEMS03 85 102 independent scorer gap 4.163336342344337e-17
+channel block PEMS03 204 221 independent scorer gap 1.1102230246251565e-16
+channel block PEMS03 187 204 independent scorer gap 6.938893903907228e-17
+channel block PEMS03 221 238 independent scorer gap 5.551115123125783e-17
+channel block PEMS03 306 323 independent scorer gap 1.3877787807814457e-17
+channel block PEMS03 68 85 independent scorer gap 5.551115123125783e-17
+channel block PEMS03 17 34 independent scorer gap 5.551115123125783e-17
+channel block PEMS03 340 358 independent scorer gap 4.163336342344337e-17
+channel block PEMS03 0 17 independent scorer gap 1.1102230246251565e-16
+channel block PEMS03 289 306 independent scorer gap 4.163336342344337e-17
+channel block PEMS03 170 187 independent scorer gap 2.7755575615628914e-17
+channel block PEMS03 255 272 independent scorer gap 8.326672684688674e-17
+done PEMS03 seconds 42.1
+begin Traffic 2026-12-28 17:14:00
+routed Traffic 1 shards, 21 workers 8.1
+channel block Traffic 246 287 independent scorer gap 8.326672684688674e-17
+channel block Traffic 656 697 independent scorer gap 5.551115123125783e-17
+channel block Traffic 451 492 independent scorer gap 2.220446049250313e-16
+channel block Traffic 328 369 independent scorer gap 5.551115123125783e-17
+channel block Traffic 820 862 independent scorer gap 5.551115123125783e-17
+channel block Traffic 574 615 independent scorer gap 3.3306690738754696e-16
+channel block Traffic 205 246 independent scorer gap 5.551115123125783e-17
+channel block Traffic 697 738 independent scorer gap 1.6653345369377348e-16
+channel block Traffic 410 451 independent scorer gap 5.551115123125783e-17
+channel block Traffic 287 328 independent scorer gap 4.440892098500626e-16
+channel block Traffic 369 410 independent scorer gap 8.326672684688674e-17
+channel block Traffic 738 779 independent scorer gap 1.1102230246251565e-16
+channel block Traffic 0 41 independent scorer gap 1.1102230246251565e-16
+channel block Traffic 779 820 independent scorer gap 5.551115123125783e-17
+channel block Traffic 123 164 independent scorer gap 3.3306690738754696e-16
+channel block Traffic 492 533 independent scorer gap 3.552713678800501e-15
+channel block Traffic 164 205 independent scorer gap 6.661338147750939e-16
+channel block Traffic 82 123 independent scorer gap 5.551115123125783e-17
+channel block Traffic 615 656 independent scorer gap 1.1102230246251565e-16
+channel block Traffic 41 82 independent scorer gap 8.326672684688674e-17
+channel block Traffic 533 574 independent scorer gap 8.326672684688674e-17
+done Traffic seconds 129.5
+{
+  "tasks": 9,
+  "models": {
+    "Lean": {
+      "rows": 30,
+      "origins": 191596,
+      "max_abs_gap": 9.514611321037592e-12,
+      "level12": 0.15980972558593648,
+      "wave12": 0.08680099138004913,
+      "MAE": 0.28381436052693343,
+      "MSE": 0.24661071696598574
+    },
+    "MSE": {
+      "rows": 30,
+      "origins": 191596,
+      "max_abs_gap": 6.152856002472618e-13,
+      "level12": 0.1595166968208649,
+      "wave12": 0.08680762254439486,
+      "MAE": 0.28357475554197564,
+      "MSE": 0.2463243193652597
+    }
+  },
+  "max_scorer_gap": 3.552713678800501e-15,
+  "within_1e-6": true
+}

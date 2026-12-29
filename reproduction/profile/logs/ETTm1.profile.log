@@ -1,0 +1,5 @@
+ETTm1 normalized data verified 3fceef4a598e9a40ba907e8e98f040b9085035a1aa23bc247e8f9664295bb1ce
+ETTm1 route 4.838504277169704
+ETTm1 pool 5.81464110314846
+ETTm1 checks [4.44089210e-16 1.90734863e-06 0.00000000e+00]
+ETTm1 MSE/MAE [0.33021027 0.36310087] {'task': 'ETTm1', 'shards': 7, 'channels': 7, 'first': 46080, 'end_test': 57600, 'cases': 44740, 'scorer_gap': 4.440892098500626e-16, 'prefix_gap': 1.9073486328125e-06, 'feedback_gap': 0.0, 'worker_seconds': 62.25486636161804, 'seconds': 24.667105682194233}

@@ -1,0 +1,5 @@
+PEMS08 normalized data verified 91bc354285755780a3547e6cb51aa876c6a19f34fc78aef45af94dd86aa5a98f
+PEMS08 route 2.6845386549830437
+PEMS08 pool 3.623377226293087
+PEMS08 checks [2.66453526e-15 4.29153442e-06 0.00000000e+00]
+PEMS08 MSE/MAE [0.079672   0.16350629] {'task': 'PEMS08', 'shards': 12, 'channels': 170, 'first': 14380, 'end_test': 17856, 'cases': 3429, 'scorer_gap': 2.6645352591003757e-15, 'prefix_gap': 4.291534423828125e-06, 'feedback_gap': 0.0, 'worker_seconds': 215.92051100730896, 'seconds': 42.759275771677494}

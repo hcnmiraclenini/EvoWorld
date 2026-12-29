@@ -1,0 +1,110 @@
+{
+  "records": [
+    {
+      "model": "Lean",
+      "task": "Electricity",
+      "H": 96,
+      "origins": 5167,
+      "arm": "single_withoutSafe_noNear+rank16+two",
+      "level12": 0.06942504158608984,
+      "wave12": 0.053409943808974035,
+      "MAE": 0.21696128847519028,
+      "MSE": 0.12283498539506378,
+      "levelH": 0.03296073270626039,
+      "waveH": 0.08987425268880403
+    },
+    {
+      "model": "Lean",
+      "task": "Electricity",
+      "H": 192,
+      "origins": 5071,
+      "arm": "single_withoutSafe_noNear+rank16+two",
+      "level12": 0.0815910754906838,
+      "wave12": 0.05554289142013401,
+      "MAE": 0.23053362941899644,
+      "MSE": 0.13713396691081756,
+      "levelH": 0.033879712829541796,
+      "waveH": 0.10325425408127596
+    },
+    {
+      "model": "Lean",
+      "task": "Electricity",
+      "H": 336,
+      "origins": 4927,
+      "arm": "single_withoutSafe_noNear+rank16+two",
+      "level12": 0.0926836429306729,
+      "wave12": 0.058006931069075306,
+      "MAE": 0.24556521708422338,
+      "MSE": 0.15069057399974808,
+      "levelH": 0.036735480993821214,
+      "waveH": 0.1139550930059273
+    },
+    {
+      "model": "Lean",
+      "task": "Electricity",
+      "H": 720,
+      "origins": 4543,
+      "arm": "single_withoutSafe_noNear+rank16+two",
+      "level12": 0.11683815382959578,
+      "wave12": 0.06393193207604221,
+      "MAE": 0.27288072033910643,
+      "MSE": 0.1807700859056378,
+      "levelH": 0.047203664752905154,
+      "waveH": 0.13356642115273262
+    },
+    {
+      "model": "MSE",
+      "task": "Electricity",
+      "H": 96,
+      "origins": 5167,
+      "arm": "both_withoutAbsolute_noNear+rank16+two+noLimit",
+      "level12": 0.06939381041412794,
+      "wave12": 0.05340259261098438,
+      "MAE": 0.21684374074939347,
+      "MSE": 0.12279640302511198,
+      "levelH": 0.032914973857156395,
+      "waveH": 0.08988142916795554
+    },
+    {
+      "model": "MSE",
+      "task": "Electricity",
+      "H": 192,
+      "origins": 5071,
+      "arm": "both_withoutAbsolute_noNear+rank16+two+noLimit",
+      "level12": 0.08163117238002178,
+      "wave12": 0.055534877929360495,
+      "MAE": 0.2304438760033295,
+      "MSE": 0.1371660503093827,
+      "levelH": 0.03388423395585123,
+      "waveH": 0.10328181635353118
+    },
+    {
+      "model": "MSE",
+      "task": "Electricity",
+      "H": 336,
+      "origins": 4927,
+      "arm": "both_withoutAbsolute_noNear+rank16+two+noLimit",
+      "level12": 0.09280192405307848,
+      "wave12": 0.05800251586830206,
+      "MAE": 0.2455135234967465,
+      "MSE": 0.1508044399213805,
+      "levelH": 0.0367719650258066,
+      "waveH": 0.11403247489557432
+    },
+    {
+      "model": "MSE",
+      "task": "Electricity",
+      "H": 720,
+      "origins": 4543,
+      "arm": "both_withoutAbsolute_noNear+rank16+two+noLimit",
+      "level12": 0.11720138798216177,
+      "wave12": 0.0639111263181872,
+      "MAE": 0.27291044587365343,
+      "MSE": 0.18111251430034755,
+      "levelH": 0.04744470829270202,
+      "waveH": 0.13366780600764658
+    }
+  ],
+  "max_scorer_gap": 1.4432899320127035e-15,
+  "seconds": 88.04071366041899
+}

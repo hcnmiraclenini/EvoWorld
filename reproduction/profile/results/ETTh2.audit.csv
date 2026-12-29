@@ -1,0 +1,2 @@
+task,shards,channels,first,end_test,cases,scorer_gap,prefix_gap,feedback_gap,worker_seconds,seconds
+ETTh2,7,7,11520,14400,10180,4.996003610813204e-16,1.0728836059570312e-06,0.0,12.957603931427002,6.184997580945492

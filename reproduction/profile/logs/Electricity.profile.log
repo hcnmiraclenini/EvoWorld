@@ -1,0 +1,5 @@
+Electricity normalized data verified afc9a21562e0029b61abb8955ae8bee8cf9925c031ee6f4073ba4cfeb99a213a
+Electricity route 6.209895342588425
+Electricity pool 17.807692140340805
+Electricity checks [1.77635684e-15 1.43051147e-06 0.00000000e+00]
+Electricity MSE/MAE [0.14824072 0.24112746] {'task': 'Electricity', 'shards': 12, 'channels': 321, 'first': 21042, 'end_test': 26304, 'cases': 19708, 'scorer_gap': 1.7763568394002505e-15, 'prefix_gap': 1.430511474609375e-06, 'feedback_gap': 0.0, 'worker_seconds': 1200.5518245697021, 'seconds': 119.84167256206274}

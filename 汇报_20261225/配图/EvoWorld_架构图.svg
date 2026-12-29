@@ -1,0 +1,353 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="1190.2pt" height="743.8pt" viewBox="0 0 1190.2 743.8" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-25T12:41:58.878017</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.7, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 743.8 
+L 1190.2 743.8 
+L 1190.2 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 38.745854 197.416078 
+L 197.909024 197.416078 
+Q 205.078537 197.416078 205.078537 190.265098 
+L 205.078537 85.145686 
+Q 205.078537 77.994706 197.909024 77.994706 
+L 38.745854 77.994706 
+Q 31.576341 77.994706 31.576341 85.145686 
+L 31.576341 190.265098 
+Q 31.576341 197.416078 38.745854 197.416078 
+z
+" clip-path="url(#p1ef683ebc4)" style="fill: #f4f7f8; stroke: #c5d0d6; stroke-width: 1.15; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 235.907439 197.416078 
+L 488.274268 197.416078 
+Q 495.44378 197.416078 495.44378 190.265098 
+L 495.44378 85.145686 
+Q 495.44378 77.994706 488.274268 77.994706 
+L 235.907439 77.994706 
+Q 228.737927 77.994706 228.737927 85.145686 
+L 228.737927 190.265098 
+Q 228.737927 197.416078 235.907439 197.416078 
+z
+" clip-path="url(#p1ef683ebc4)" style="fill: #e8f1f6; stroke: #b7cdd8; stroke-width: 1.15; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 205.363234 137.347843 
+Q 216.907637 137.347843 226.551382 137.347843 
+" clip-path="url(#p1ef683ebc4)" style="fill: none; stroke: #2f6f8f; stroke-width: 1.7; stroke-linecap: round"/>
+    <path d="M 222.151382 135.147843 
+L 226.551382 137.347843 
+L 222.151382 139.547843 
+z
+" clip-path="url(#p1ef683ebc4)" style="fill: #2f6f8f; stroke: #2f6f8f; stroke-width: 1.7; stroke-linecap: round"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 529.857439 152.364902 
+L 818.071829 152.364902 
+Q 825.241341 152.364902 825.241341 145.213922 
+L 825.241341 85.145686 
+Q 825.241341 77.994706 818.071829 77.994706 
+L 529.857439 77.994706 
+Q 522.687927 77.994706 522.687927 85.145686 
+L 522.687927 145.213922 
+Q 522.687927 152.364902 529.857439 152.364902 
+z
+" clip-path="url(#p1ef683ebc4)" style="fill: #e8f1f6; stroke: #b7cdd8; stroke-width: 1.15; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 529.857439 240.321961 
+L 818.071829 240.321961 
+Q 825.241341 240.321961 825.241341 233.17098 
+L 825.241341 170.957451 
+Q 825.241341 163.806471 818.071829 163.806471 
+L 529.857439 163.806471 
+Q 522.687927 163.806471 522.687927 170.957451 
+L 522.687927 233.17098 
+Q 522.687927 240.321961 529.857439 240.321961 
+z
+" clip-path="url(#p1ef683ebc4)" style="fill: #e7f3ee; stroke: #b7d4c8; stroke-width: 1.15; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 495.661526 124.841571 
+Q 509.064153 119.828577 520.686571 115.481436 
+" clip-path="url(#p1ef683ebc4)" style="fill: none; stroke: #2f6f8f; stroke-width: 1.7; stroke-linecap: round"/>
+    <path d="M 515.79469 114.962297 
+L 520.686571 115.481436 
+L 517.336131 119.083457 
+z
+" clip-path="url(#p1ef683ebc4)" style="fill: #2f6f8f; stroke: #2f6f8f; stroke-width: 1.7; stroke-linecap: round"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 495.271194 158.212173 
+Q 509.065869 179.538651 521.828262 199.269229 
+" clip-path="url(#p1ef683ebc4)" style="fill: none; stroke: #2f6f8f; stroke-width: 1.7; stroke-linecap: round"/>
+    <path d="M 521.285789 194.379881 
+L 521.828262 199.269229 
+L 517.5913 196.769599 
+z
+" clip-path="url(#p1ef683ebc4)" style="fill: #2f6f8f; stroke: #2f6f8f; stroke-width: 1.7; stroke-linecap: round"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 859.655 222.44451 
+L 1147.86939 222.44451 
+Q 1155.038902 222.44451 1155.038902 215.293529 
+L 1155.038902 103.023137 
+Q 1155.038902 95.872157 1147.86939 95.872157 
+L 859.655 95.872157 
+Q 852.485488 95.872157 852.485488 103.023137 
+L 852.485488 215.293529 
+Q 852.485488 222.44451 859.655 222.44451 
+z
+" clip-path="url(#p1ef683ebc4)" style="fill: #f7f1e6; stroke: #d8c7a4; stroke-width: 1.15; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 825.23504 115.173519 
+Q 838.865392 128.768639 851.150037 141.021531 
+" clip-path="url(#p1ef683ebc4)" style="fill: none; stroke: #2f6f8f; stroke-width: 1.7; stroke-linecap: round"/>
+    <path d="M 849.588364 136.356643 
+L 851.150037 141.021531 
+L 846.481123 139.471936 
+z
+" clip-path="url(#p1ef683ebc4)" style="fill: #2f6f8f; stroke: #2f6f8f; stroke-width: 1.7; stroke-linecap: round"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 825.403076 201.224639 
+Q 838.863302 193.84065 850.657143 187.370804 
+" clip-path="url(#p1ef683ebc4)" style="fill: none; stroke: #2f6f8f; stroke-width: 1.7; stroke-linecap: round"/>
+    <path d="M 845.741364 187.558203 
+L 850.657143 187.370804 
+L 847.857594 191.415867 
+z
+" clip-path="url(#p1ef683ebc4)" style="fill: #2f6f8f; stroke: #2f6f8f; stroke-width: 1.7; stroke-linecap: round"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 38.745854 483.455294 
+L 818.071829 483.455294 
+Q 825.241341 483.455294 825.241341 476.304314 
+L 825.241341 267.495686 
+Q 825.241341 260.344706 818.071829 260.344706 
+L 38.745854 260.344706 
+Q 31.576341 260.344706 31.576341 267.495686 
+L 31.576341 476.304314 
+Q 31.576341 483.455294 38.745854 483.455294 
+z
+" clip-path="url(#p1ef683ebc4)" style="fill: #fbfcfd; stroke: #c5d0d6; stroke-width: 1.15; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_13">
+    <path d="M 859.655 483.455294 
+L 1147.86939 483.455294 
+Q 1155.038902 483.455294 1155.038902 476.304314 
+L 1155.038902 267.495686 
+Q 1155.038902 260.344706 1147.86939 260.344706 
+L 859.655 260.344706 
+Q 852.485488 260.344706 852.485488 267.495686 
+L 852.485488 476.304314 
+Q 852.485488 483.455294 859.655 483.455294 
+z
+" clip-path="url(#p1ef683ebc4)" style="fill: #e7f3ee; stroke: #b7d4c8; stroke-width: 1.15; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_14">
+    <path d="M 825.522101 371.9 
+Q 838.863875 371.9 850.304992 371.9 
+" clip-path="url(#p1ef683ebc4)" style="fill: none; stroke: #2f6f8f; stroke-width: 1.7; stroke-linecap: round"/>
+    <path d="M 845.904992 369.7 
+L 850.304992 371.9 
+L 845.904992 374.1 
+z
+" clip-path="url(#p1ef683ebc4)" style="fill: #2f6f8f; stroke: #2f6f8f; stroke-width: 1.7; stroke-linecap: round"/>
+   </g>
+   <g id="patch_15">
+    <path d="M 1003.762195 222.732836 
+Q 1003.762195 241.398051 1003.762195 258.162608 
+" clip-path="url(#p1ef683ebc4)" style="fill: none; stroke: #2f6f8f; stroke-width: 1.7; stroke-linecap: round"/>
+    <path d="M 1005.962195 253.762608 
+L 1003.762195 258.162608 
+L 1001.562195 253.762608 
+z
+" clip-path="url(#p1ef683ebc4)" style="fill: #2f6f8f; stroke: #2f6f8f; stroke-width: 1.7; stroke-linecap: round"/>
+   </g>
+   <g id="patch_16">
+    <path d="M 38.745854 717.292353 
+L 1147.86939 717.292353 
+Q 1155.038902 717.292353 1155.038902 710.141373 
+L 1155.038902 512.059216 
+Q 1155.038902 504.908235 1147.86939 504.908235 
+L 38.745854 504.908235 
+Q 31.576341 504.908235 31.576341 512.059216 
+L 31.576341 710.141373 
+Q 31.576341 717.292353 38.745854 717.292353 
+z
+" clip-path="url(#p1ef683ebc4)" style="fill: #f4f7f8; stroke: #c5d0d6; stroke-width: 1.15; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_1">
+    <text style="font-size: 20px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start; fill: #1f2a33" x="32.293293" y="35.912825" transform="rotate(-0 32.293293 35.912825)">EvoWorld：从真实观测到未来预测</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 11px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start; fill: #4a5a66" x="32.293293" y="60.374675" transform="rotate(-0 32.293293 60.374675)">每个起点只使用此前真实历史，一次发出完整未来。旧预测对账只在后续起点更新水平和波形。</text>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #1f2a33" x="118.327439" y="103.660558" transform="rotate(-0 118.327439 103.660558)">1  真实观测</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #1f2a33" x="118.327439" y="131.601042" transform="rotate(-0 118.327439 131.601042)">当前起点只看见此前历史</text>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #0b6e4f" x="118.327439" y="156.577812" transform="rotate(-0 118.327439 156.577812)">x[0 : t]</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 9.5px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #4a5a66" x="118.327439" y="182.946382" transform="rotate(-0 118.327439 182.946382)">本次未来真值不可见</text>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #1f2a33" x="362.090854" y="103.942745" transform="rotate(-0 362.090854 103.942745)">2  统一状态  W(t)</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #1f2a33" x="362.090854" y="131.676042" transform="rotate(-0 362.090854 131.676042)">X(t)：最近 96 步真实窗口</text>
+   </g>
+   <g id="text_9">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #1f2a33" x="362.090854" y="155.979219" transform="rotate(-0 362.090854 155.979219)">Z(t)：t-97 以前长期历史</text>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 9.5px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #1f2a33" x="362.090854" y="180.08599" transform="rotate(-0 362.090854 180.08599)">J / E / Pi：候选、旧预测对账、可信度</text>
+   </g>
+   <g id="text_11">
+    <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #1f2a33" x="673.964634" y="102.230362" transform="rotate(-0 673.964634 102.230362)">3a  主体状态推演</text>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #1f2a33" x="673.964634" y="130.170846" transform="rotate(-0 673.964634 130.170846)">近期 96 步编码、递推、校准</text>
+   </g>
+   <g id="text_13">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #1f2a33" x="673.964634" y="147.333199" transform="rotate(-0 673.964634 147.333199)">冻结权重给出多条候选轨迹</text>
+   </g>
+   <g id="text_14">
+    <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #1f2a33" x="673.964634" y="188.042126" transform="rotate(-0 673.964634 188.042126)">3b  长期历史参照</text>
+   </g>
+   <g id="text_15">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #1f2a33" x="673.964634" y="214.552414" transform="rotate(-0 673.964634 214.552414)">共用季节分解，生成三条轨迹</text>
+   </g>
+   <g id="text_16">
+    <text style="font-size: 9.2px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #1f2a33" x="673.964634" y="232.918213" transform="rotate(-0 673.964634 232.918213)">R 多尺度共享   P 逐变量周期   K 低秩分块</text>
+   </g>
+   <g id="text_17">
+    <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #1f2a33" x="1003.762195" y="123.683303" transform="rotate(-0 1003.762195 123.683303)">4  校准并选出主预测 B</text>
+   </g>
+   <g id="text_18">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #1f2a33" x="1003.762195" y="153.053983" transform="rotate(-0 1003.762195 153.053983)">主体候选先校准，再选出主预测</text>
+   </g>
+   <g id="text_19">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #1f2a33" x="1003.762195" y="178.797512" transform="rotate(-0 1003.762195 178.797512)">旧预测整段对账只更新后续起点</text>
+   </g>
+   <g id="text_20">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #1f2a33" x="1003.762195" y="204.541042" transform="rotate(-0 1003.762195 204.541042)">已经发出的预测保持原样</text>
+   </g>
+   <g id="text_21">
+    <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start; fill: #1f2a33" x="46.632317" y="286.010558" transform="rotate(-0 46.632317 286.010558)">5  每 12 步正交读出</text>
+   </g>
+   <g id="text_22">
+    <text style="font-size: 10.4px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start; fill: #1f2a33" x="46.632317" y="314.064417" transform="rotate(-0 46.632317 314.064417)">P 把 12 个数换成块均值，只保留整体水平；Q = I - P 去掉均值，只保留块内起伏。</text>
+   </g>
+   <g id="text_23">
+    <text style="font-size: 12.5px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start; fill: #0b6e4f" x="46.632317" y="348.526079" transform="rotate(-0 46.632317 348.526079)">y_hat = B + sum_i [ w_i^L  P(R_i - B) + w_i^W  Q(R_i - B) ]</text>
+   </g>
+   <g id="text_24">
+    <text style="font-size: 10.4px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start; fill: #1f2a33" x="46.632317" y="378.511803" transform="rotate(-0 46.632317 378.511803)">水平和波形各用一组非负权重。三条参照合计不超过 0.8，再乘 n / (n + 32)。</text>
+   </g>
+   <g id="text_25">
+    <text style="font-size: 10.4px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start; fill: #1f2a33" x="46.632317" y="407.027162" transform="rotate(-0 46.632317 407.027162)">旧预测对账不足时，外层修正接近零，输出回到主预测 B。每个分量至少保留 20% 主预测。</text>
+   </g>
+   <g id="text_26">
+    <text style="font-size: 10.4px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start; fill: #1f2a33" x="46.632317" y="435.631083" transform="rotate(-0 46.632317 435.631083)">因为 P 与 Q 正交，一块里的 MSE = 水平误差 + 波形误差。MAE 单独报告。</text>
+   </g>
+   <g id="text_27">
+    <text style="font-size: 10.4px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start; fill: #1f2a33" x="46.632317" y="464.235005" transform="rotate(-0 46.632317 464.235005)">读出后再还原到原始单位，得到未来 H 步轨迹。</text>
+   </g>
+   <g id="text_28">
+    <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #1f2a33" x="1003.762195" y="289.586048" transform="rotate(-0 1003.762195 289.586048)">6  最终预测</text>
+   </g>
+   <g id="text_29">
+    <text style="font-size: 13px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #0b6e4f" x="1003.762195" y="324.202238" transform="rotate(-0 1003.762195 324.202238)">未来 H 步轨迹</text>
+   </g>
+   <g id="text_30">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #1f2a33" x="1003.762195" y="354.752255" transform="rotate(-0 1003.762195 354.752255)">ETT / Weather / Electricity / Traffic</text>
+   </g>
+   <g id="text_31">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #1f2a33" x="1003.762195" y="379.024963" transform="rotate(-0 1003.762195 379.024963)">H = 96, 192, 336, 720</text>
+   </g>
+   <g id="text_32">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #1f2a33" x="1003.762195" y="409.059081" transform="rotate(-0 1003.762195 409.059081)">PEMS03 / PEMS08</text>
+   </g>
+   <g id="text_33">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #1f2a33" x="1003.762195" y="433.372414" transform="rotate(-0 1003.762195 433.372414)">H = 48</text>
+   </g>
+   <g id="text_34">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #1f2a33" x="1003.762195" y="463.406532" transform="rotate(-0 1003.762195 463.406532)">每个起点一次发完，参数冻结</text>
+   </g>
+   <g id="text_35">
+    <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start; fill: #1f2a33" x="46.632317" y="531.289185" transform="rotate(-0 46.632317 531.289185)">7  旧预测对账，只给后面的起点用</text>
+   </g>
+   <g id="text_36">
+    <text style="font-size: 10.4px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start; fill: #1f2a33" x="46.632317" y="560.77324" transform="rotate(-0 46.632317 560.77324)">当前起点一次发出完整 H 步。这 H 步自己的真实答案不进入这一次预测。</text>
+   </g>
+   <g id="text_37">
+    <text style="font-size: 10.4px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start; fill: #1f2a33" x="46.632317" y="589.377162" transform="rotate(-0 46.632317 589.377162)">滚到后续起点后，更早预测的真实值已经成为历史，才更新水平和波形统计，供这一次新预测使用。</text>
+   </g>
+   <g id="text_38">
+    <text style="font-size: 10.4px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start; fill: #1f2a33" x="46.632317" y="617.981083" transform="rotate(-0 46.632317 617.981083)">整条旧预测要等它的 H 步真实值都成为历史，才进入选择器。每段登记起始、中间、末尾三个 12 步块。</text>
+   </g>
+   <g id="text_39">
+    <text style="font-size: 10.4px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start; fill: #1f2a33" x="46.632317" y="646.626442" transform="rotate(-0 46.632317 646.626442)">当前起点最近窗口是 [t-96, t-1]，长期支路最多看到 t-97。预测值不写回真实历史。</text>
+   </g>
+   <g id="text_40">
+    <text style="font-size: 10.4px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start; fill: #8a6a2f" x="46.632317" y="683.770103" transform="rotate(-0 46.632317 683.770103)">虚线表示：对账只在后续起点回到状态。已经发出的预测不再改写。测试期间网络参数固定。</text>
+   </g>
+   <g id="patch_17">
+    <path d="M 362.090854 503.619976 
+Q 362.090854 351.160344 362.090854 200.321861 
+" style="fill: none; stroke-dasharray: 5.8,4.35; stroke-dashoffset: 0; stroke: #8a6a2f; stroke-width: 1.45; stroke-linecap: round"/>
+    <path d="M 360.090854 204.321861 
+L 362.090854 200.321861 
+L 364.090854 204.321861 
+z
+" style="fill: #8a6a2f; stroke-dasharray: 5.8,4.35; stroke-dashoffset: 0; stroke: #8a6a2f; stroke-width: 1.45; stroke-linecap: round"/>
+   </g>
+   <g id="patch_18">
+    <path d="M 1003.762195 503.626087 
+Q 1003.762195 494.183839 1003.762195 486.36274 
+" style="fill: none; stroke-dasharray: 5.8,4.35; stroke-dashoffset: 0; stroke: #8a6a2f; stroke-width: 1.45; stroke-linecap: round"/>
+    <path d="M 1001.762195 490.36274 
+L 1003.762195 486.36274 
+L 1005.762195 490.36274 
+z
+" style="fill: #8a6a2f; stroke-dasharray: 5.8,4.35; stroke-dashoffset: 0; stroke: #8a6a2f; stroke-width: 1.45; stroke-linecap: round"/>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p1ef683ebc4">
+   <rect x="7.2" y="7.2" width="1175.8" height="729.4"/>
+  </clipPath>
+ </defs>
+</svg>

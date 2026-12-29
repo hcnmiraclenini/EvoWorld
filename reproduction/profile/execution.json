@@ -1,0 +1,87 @@
+{
+  "scheme": "Profile",
+  "run": "2026-12-28",
+  "environment": {
+    "python": "3.10.18",
+    "torch": "2.9.1+cu128",
+    "numpy": "1.26.4",
+    "pandas": "2.3.3",
+    "gxx": "9.4.0",
+    "OMP_NUM_THREADS": 1,
+    "OPENBLAS_NUM_THREADS": 1,
+    "MKL_NUM_THREADS": 1,
+    "NUMEXPR_MAX_THREADS": 1,
+    "CUDA_DEVICE_ORDER": "PCI_BUS_ID"
+  },
+  "root": "reproduction/profile",
+  "data": "study/paths.example.json",
+  "binary": "g++ -O3 -fPIC -shared -march=native -fopenmp-simd score7.cpp -o .runtime/score7.so",
+  "scheduling": "Stages were launched separately in parallel, generate then review then score per task. Re-run with run.py --run <NEW_RUN> --gpus 4,0 --workers 14 or adjust GPU and CPU limits to the available devices.",
+  "commands": [
+    {
+      "task": "ETTh1",
+      "gpu": null,
+      "generate": "python -Bu generate.py ETTh1 generate",
+      "review": "python -Bu generate.py ETTh1 review --workers 2",
+      "profile": "python -Bu score.py ETTh1 --workers 4"
+    },
+    {
+      "task": "ETTh2",
+      "gpu": null,
+      "generate": "python -Bu generate.py ETTh2 generate",
+      "review": "python -Bu generate.py ETTh2 review --workers 2",
+      "profile": "python -Bu score.py ETTh2 --workers 6"
+    },
+    {
+      "task": "ETTm1",
+      "gpu": null,
+      "generate": "python -Bu generate.py ETTm1 generate",
+      "review": "python -Bu generate.py ETTm1 review --workers 4",
+      "profile": "python -Bu score.py ETTm1 --workers 4"
+    },
+    {
+      "task": "ETTm2",
+      "gpu": null,
+      "generate": "python -Bu generate.py ETTm2 generate",
+      "review": "python -Bu generate.py ETTm2 review --workers 4",
+      "profile": "python -Bu score.py ETTm2 --workers 4"
+    },
+    {
+      "task": "Weather",
+      "gpu": null,
+      "generate": "python -Bu generate.py Weather generate",
+      "review": "python -Bu generate.py Weather review --workers 6",
+      "profile": "python -Bu score.py Weather --workers 6"
+    },
+    {
+      "task": "PEMS03",
+      "gpu": null,
+      "generate": "python -Bu generate.py PEMS03 generate",
+      "review": "python -Bu generate.py PEMS03 review --workers 8",
+      "profile": "python -Bu score.py PEMS03 --workers 8"
+    },
+    {
+      "task": "PEMS08",
+      "gpu": null,
+      "generate": "python -Bu generate.py PEMS08 generate",
+      "review": "python -Bu generate.py PEMS08 review --workers 6",
+      "profile": "python -Bu score.py PEMS08 --workers 6"
+    },
+    {
+      "task": "Electricity",
+      "gpu": 0,
+      "generate": "python -Bu generate.py Electricity generate --cuda",
+      "review": "python -Bu generate.py Electricity review --workers 12",
+      "profile": "python -Bu score.py Electricity --workers 12"
+    },
+    {
+      "task": "Traffic",
+      "gpu": 4,
+      "generate": "python -Bu generate.py Traffic generate --cuda",
+      "review": "python -Bu generate.py Traffic review --workers 14",
+      "profile": "python -Bu score.py Traffic --workers 12"
+    }
+  ],
+  "compare": "python -B verify.py --save",
+  "coverage": "Run no source/*.py training or legacy jobs. All predictions and route scores were built anew from the repository's own nine raw panels with local frozen inference weights."
+}

@@ -1,0 +1,5 @@
+ETTm2 normalized data verified e41c020b7ec821a3e442b05b6b43bb27783f8beb16132e56930cc53459df8c1a
+ETTm2 route 4.555887050926685
+ETTm2 pool 5.057607635855675
+ETTm2 checks [4.99600361e-16 1.19209290e-06 0.00000000e+00]
+ETTm2 MSE/MAE [0.23850283 0.30004082] {'task': 'ETTm2', 'shards': 7, 'channels': 7, 'first': 46080, 'end_test': 57600, 'cases': 44740, 'scorer_gap': 4.996003610813204e-16, 'prefix_gap': 1.1920928955078125e-06, 'feedback_gap': 0.0, 'worker_seconds': 61.49336886405945, 'seconds': 22.88619714230299}

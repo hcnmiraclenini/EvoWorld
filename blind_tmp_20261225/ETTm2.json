@@ -1,0 +1,41 @@
+{
+  "task": "ETTm2",
+  "start": 57600,
+  "end_train": 34560,
+  "end_val": 46080,
+  "end_test": 57600,
+  "rows": 69680,
+  "channels": 7,
+  "source_file": "/root/data3/huangchanni/moe/ts_restart/\u79d1\u7814\u5f52\u6863/\u672c\u5730\u5b9e\u9a8c_20261221/\u539f\u76ee\u5f55/2026-12-17/root-data3-huangchanni-moe-ts-restart/work/drift_check/work/long/ETTm2.csv",
+  "source_sha256": "db973ca252c6410a30d0469b13d696cf919648d0f3fd588c60f03fdbdbadd1fd",
+  "selection": "frozen EvoWorldLean, no blind-holdout tuning",
+  "runtime_shim": "torch 1.8.1 compatibility only",
+  "protocol_note": "start uses sealed prefix through end_val because model.start requires first=end_val; scaler hash remains end_train only",
+  "run_utc": "2026-12-25T09:29:37Z",
+  "metrics": {
+    "96": {
+      "MSE": 10.699424039442135,
+      "MAE": 2.0675194603035756,
+      "level12": 9.183854793916291,
+      "wave12": 1.5155692455258443
+    },
+    "192": {
+      "MSE": 9.450681915203234,
+      "MAE": 1.9995163735490855,
+      "level12": 7.853178663097843,
+      "wave12": 1.5975032521053905
+    },
+    "336": {
+      "MSE": 10.2778058880871,
+      "MAE": 2.11999580574394,
+      "level12": 8.729003024750329,
+      "wave12": 1.5488028633367712
+    },
+    "720": {
+      "MSE": 10.616503335658836,
+      "MAE": 2.2746643989066,
+      "level12": 9.099440710587093,
+      "wave12": 1.517062625071743
+    }
+  }
+}

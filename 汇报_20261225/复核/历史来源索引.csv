@@ -1,0 +1,11 @@
+﻿source,records,path
+FullOutput,44,EvoWorld-history/full_output9_20261222/scores.csv
+Lag1,13,EvoWorld-history/dual_lag_lab_20261223/lengths.csv
+Lag2,11,EvoWorld-history/dual_lag_lab_20261223/lengths2.csv
+MAE9,11,EvoWorld-history/mae9_20261223/horizons.csv
+Prune,132,EvoWorld-20261224/evidence/ablation/EvoWorld-Ablation.zip#tables/*_lengths.csv
+Soft,32,EvoWorld-history/Soft-Structure-Ablation-v1/tables/lengths.csv
+Solo,14,EvoWorld-history/solo_evolve9_20261223/lengths.csv
+StateTrust,50,EvoWorld-history/state_trust9_20261223/lengths.csv
+Trust9,35,EvoWorld-history/trust9_20261223/steps.csv
+Unified,5,EvoWorld-history/EvoWorld-Unified-20261224/tables/scores.csv
